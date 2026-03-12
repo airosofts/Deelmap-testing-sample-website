@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>22 Ocean Walk, Malibu CA 90265 | Beachfront | Malibu Estates</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* ── 2024 Gradient Mesh + Neon Accents ── */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+:root{
+  --bg:#050510; --s:#0d0d1e; --s2:#14142b;
+  --border:rgba(255,255,255,.06);
+  --text:#f0f0ff; --muted:#6868a0;
+  --cyan:#00e5ff; --pink:#ff2d78; --purple:#9945ff;
+  --r:18px;
+}
+html{scroll-behavior:smooth;}
+body{background:var(--bg);color:var(--text);font-family:'Plus Jakarta Sans',system-ui,sans-serif;overflow-x:hidden;}
+
+/* MESH BG */
+body::before{
+  content:''; position:fixed; inset:0; pointer-events:none; z-index:0;
+  background:
+    radial-gradient(ellipse 50% 40% at 20% 20%, rgba(0,229,255,.12), transparent),
+    radial-gradient(ellipse 40% 50% at 80% 70%, rgba(153,69,255,.12), transparent),
+    radial-gradient(ellipse 60% 40% at 60% 10%, rgba(255,45,120,.08), transparent);
+}
+nav,main,footer{position:relative;z-index:1;}
+
+/* NAV */
+nav{display:flex;align-items:center;justify-content:space-between;padding:0 52px;height:64px;background:rgba(5,5,16,.8);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100;}
+.nl{font-size:16px;font-weight:800;background:linear-gradient(90deg,var(--cyan),var(--purple));-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+.nr a{color:var(--muted);font-size:13px;font-weight:500;text-decoration:none;margin-left:24px;transition:color .2s;}
+.nr a:hover{color:var(--text);}
+.nr-cta{background:linear-gradient(135deg,var(--cyan),var(--purple));color:#fff;border:none;border-radius:10px;padding:9px 22px;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit;margin-left:20px;}
+
+/* HERO CINEMATIC */
+.hero{height:92vh;position:relative;overflow:hidden;}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}
+.hero-grad{position:absolute;inset:0;background:linear-gradient(to top,rgba(5,5,16,1) 0%,rgba(5,5,16,.4) 50%,rgba(5,5,16,.1) 100%);}
+.hero-mesh{position:absolute;inset:0;background:radial-gradient(ellipse 60% 70% at 30% 40%,rgba(0,229,255,.08),transparent);}
+.hero-bottom{position:absolute;bottom:0;left:0;right:0;z-index:2;padding:0 52px 52px;display:flex;align-items:flex-end;justify-content:space-between;}
+.hb-left{}
+.hb-tag{display:inline-flex;align-items:center;gap:8px;margin-bottom:16px;background:rgba(0,229,255,.12);border:1px solid rgba(0,229,255,.25);color:var(--cyan);font-size:11px;font-weight:700;padding:4px 14px;border-radius:100px;text-transform:uppercase;letter-spacing:.8px;}
+.hb-pulse{width:7px;height:7px;background:var(--cyan);border-radius:50%;animation:pp 1.5s infinite;}
+@keyframes pp{0%,100%{opacity:1}50%{opacity:.3}}
+.hb-h1{font-size:clamp(36px,5vw,70px);font-weight:800;letter-spacing:-1.5px;line-height:1.0;}
+.hb-h1 span{background:linear-gradient(90deg,var(--cyan),var(--purple));-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+.hb-sub{color:rgba(255,255,255,.55);font-size:15px;margin-top:8px;}
+.hb-right{text-align:right;}
+.hb-price{font-size:42px;font-weight:800;background:linear-gradient(135deg,var(--cyan),var(--pink));-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+.hb-psf{color:var(--muted);font-size:13px;margin-top:4px;}
+
+/* MAIN */
+main{max-width:1240px;margin:0 auto;padding:44px 52px 60px;}
+.back-link{display:inline-flex;align-items:center;gap:6px;color:var(--muted);text-decoration:none;font-size:13px;margin-bottom:36px;transition:color .2s;}
+.back-link:hover{color:var(--text);}
+
+/* STATS */
+.stats{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-bottom:32px;}
+.sc{background:var(--s);border:1px solid var(--border);border-radius:16px;padding:20px;text-align:center;transition:border-color .2s;}
+.sc:hover{border-color:rgba(0,229,255,.3);}
+.sc-n{font-size:24px;font-weight:800;background:linear-gradient(135deg,var(--cyan),var(--purple));-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+.sc-l{font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.8px;color:var(--muted);margin-top:5px;}
+
+/* GRID LAYOUT */
+.grid{display:grid;grid-template-columns:1fr 360px;gap:20px;align-items:start;}
+
+/* Cards */
+.card{background:var(--s);border:1px solid var(--border);border-radius:var(--r);padding:28px 32px;margin-bottom:20px;}
+.card-label{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:1.2px;color:var(--cyan);margin-bottom:16px;}
+.card-text{font-size:15px;line-height:1.85;color:rgba(255,255,255,.75);}
+
+/* Photo mosaic */
+.mosaic{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:200px 160px;gap:8px;margin-bottom:20px;}
+.m-item{overflow:hidden;border-radius:12px;background:var(--s2);}
+.m-item.tall{grid-row:span 2;}
+.m-item img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s;}
+.m-item:hover img{transform:scale(1.05);}
+
+/* Gallery grid */
+.photo-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:20px;}
+.pg-item{border-radius:10px;overflow:hidden;}
+.pg-item img{width:100%;height:100px;object-fit:cover;display:block;transition:transform .35s;}
+.pg-item:hover img{transform:scale(1.06);}
+
+/* Features */
+.feat-wrap{display:flex;flex-wrap:wrap;gap:8px;}
+.ft{background:var(--s2);border:1px solid var(--border);border-radius:100px;padding:7px 16px;font-size:12px;font-weight:600;color:rgba(255,255,255,.8);transition:all .2s;}
+.ft:hover{border-color:rgba(0,229,255,.4);color:var(--cyan);}
+
+/* Sidebar */
+.price-card{background:var(--s);border:1px solid rgba(0,229,255,.2);border-radius:var(--r);overflow:hidden;margin-bottom:16px;}
+.pc-top{background:linear-gradient(135deg,rgba(0,229,255,.1),rgba(153,69,255,.1));padding:26px;border-bottom:1px solid var(--border);}
+.pc-label{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--muted);}
+.pc-price{font-size:38px;font-weight:800;background:linear-gradient(135deg,var(--cyan),var(--purple));-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin:5px 0 3px;}
+.pc-psf{font-size:13px;color:var(--muted);}
+.pc-badge{display:inline-flex;align-items:center;gap:6px;background:rgba(0,229,255,.1);color:var(--cyan);border:1px solid rgba(0,229,255,.25);font-size:11px;font-weight:700;padding:4px 12px;border-radius:100px;margin-top:12px;}
+.pc-body{padding:16px 26px 20px;}
+.dr{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--border);font-size:13px;}
+.dr:last-child{border-bottom:none;}
+.dr .k{color:var(--muted);}
+.dr .v{font-weight:600;}
+
+.agent-card{background:var(--s);border:1px solid var(--border);border-radius:var(--r);padding:24px;margin-bottom:16px;}
+.ag-name{font-size:17px;font-weight:700;margin-bottom:3px;}
+.ag-title{font-size:12px;color:var(--muted);margin-bottom:16px;}
+.gbtn{display:block;width:100%;padding:13px;border-radius:12px;font-size:13px;font-weight:700;text-align:center;text-decoration:none;font-family:inherit;cursor:pointer;border:none;margin-bottom:10px;transition:opacity .2s;}
+.gbtn:hover{opacity:.85;text-decoration:none;}
+.gbtn.grad{background:linear-gradient(135deg,var(--cyan),var(--purple));color:#fff;}
+.gbtn.out{background:var(--s2);color:var(--text);border:1px solid var(--border);}
+
+footer{border-top:1px solid var(--border);padding:32px 52px;display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--muted);}
+.fl{background:linear-gradient(90deg,var(--cyan),var(--purple));-webkit-background-clip:text;-webkit-text-fill-color:transparent;font-weight:800;}
+footer a{color:var(--cyan);text-decoration:none;}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nl">Malibu Estates</div>
+  <div class="nr">
+    <a href="/index.html">Marketplace</a>
+    <a href="#">Properties</a>
+    <a href="#">Agents</a>
+    <button class="nr-cta">Schedule Tour</button>
+  </div>
+</nav>
+
+<div class="hero">
+  <img id="hero-img" class="hero-img" src="" alt="22 Ocean Walk hero">
+  <div class="hero-grad"></div>
+  <div class="hero-mesh"></div>
+  <div class="hero-bottom">
+    <div class="hb-left">
+      <div class="hb-tag"><span class="hb-pulse"></span>Active Listing</div>
+      <h1 class="hb-h1"><span>22 Ocean Walk</span></h1>
+      <div class="hb-sub">Malibu, California 90265 · Beachfront</div>
+    </div>
+    <div class="hb-right">
+      <div class="hb-price">$8,500,000</div>
+      <div class="hb-psf">$2,125 / sq ft</div>
+    </div>
+  </div>
+</div>
+
+<main>
+  <a href="/index.html" class="back-link">← Back to Marketplace</a>
+
+  <div class="stats">
+    <div class="sc"><div class="sc-n">3</div><div class="sc-l">Beds</div></div>
+    <div class="sc"><div class="sc-n">3.5</div><div class="sc-l">Baths</div></div>
+    <div class="sc"><div class="sc-n">4,000</div><div class="sc-l">Sq Ft</div></div>
+    <div class="sc"><div class="sc-n">2023</div><div class="sc-l">Year</div></div>
+    <div class="sc"><div class="sc-n">2</div><div class="sc-l">Parking</div></div>
+    <div class="sc"><div class="sc-n">Direct</div><div class="sc-l">Beach</div></div>
+  </div>
+
+  <div class="grid">
+    <div>
+      <div class="card">
+        <div class="card-label">About This Property</div>
+        <p class="card-text">Presented as Malibu's finest new construction of 2023, 22 Ocean Walk occupies 65 linear feet of pristine private beach on Malibu's most celebrated stretch of coastline. Designed by Olsen Studio with interiors by Kelly Wearstler, this 4,000 sqft architectural tour de force exists as pure glass and concrete between sky and sea — three bedrooms, each with ocean views, anchored by a 40-foot great room that opens completely to a private deck cantilevered over the sand. The kitchen is a bespoke Sub-Zero and Wolf composition with a Calacatta book-match island. A rooftop deck with a plunge pool and fire feature completes one of California's most extraordinary residential offerings.</p>
+      </div>
+
+      <div class="mosaic" id="mosaic"></div>
+
+      <div class="card">
+        <div class="card-label">Features &amp; Amenities</div>
+        <div class="feat-wrap">
+          <span class="ft">65ft private beachfront</span>
+          <span class="ft">Kelly Wearstler interiors</span>
+          <span class="ft">Rooftop plunge pool</span>
+          <span class="ft">Cantilevered ocean deck</span>
+          <span class="ft">Wolf + Sub-Zero kitchen</span>
+          <span class="ft">Calacatta marble island</span>
+          <span class="ft">40ft great room</span>
+          <span class="ft">Control4 automation</span>
+          <span class="ft">Rooftop fire feature</span>
+          <span class="ft">2 EV garage spaces</span>
+          <span class="ft">Private beach access</span>
+          <span class="ft">Lutron shading</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-label">Gallery</div>
+        <div class="photo-grid" id="photo-grid"></div>
+      </div>
+    </div>
+
+    <div>
+      <div class="price-card">
+        <div class="pc-top">
+          <div class="pc-label">Listing Price</div>
+          <div class="pc-price">$8,500,000</div>
+          <div class="pc-psf">$2,125 per sq ft</div>
+          <div class="pc-badge">✓ For Sale</div>
+        </div>
+        <div class="pc-body">
+          <div class="dr"><span class="k">Type</span><span class="v">Beachfront</span></div>
+          <div class="dr"><span class="k">Year Built</span><span class="v">2023</span></div>
+          <div class="dr"><span class="k">Living Area</span><span class="v">4,000 sqft</span></div>
+          <div class="dr"><span class="k">Beach</span><span class="v">65 linear ft</span></div>
+          <div class="dr"><span class="k">Parking</span><span class="v">2-Car Garage</span></div>
+          <div class="dr"><span class="k">HOA</span><span class="v">$1,200/mo</span></div>
+          <div class="dr"><span class="k">Taxes</span><span class="v">$105,000/yr</span></div>
+          <div class="dr"><span class="k">MLS #</span><span class="v">MAL-2024-0022</span></div>
+        </div>
+      </div>
+
+      <div class="agent-card">
+        <div class="ag-name">Tyler Brennan</div>
+        <div class="ag-title">Malibu Estates · CA-071928 · (310) 555-0924</div>
+        <a href="mailto:tbrennan@malibuest.com" class="gbtn grad">✉ Private Enquiry</a>
+        <a href="tel:+13105550924" class="gbtn out">📞 (310) 555-0924</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="fl">Malibu Estates</div>
+  <p>&copy; 2024 Malibu Estates. <a href="/index.html">Marketplace</a></p>
+</footer>
+
+<script>
+const IMAGES = __IMAGES_JSON__;
+if(IMAGES[0]) document.getElementById('hero-img').src = IMAGES[0];
+
+// Mosaic
+const mosaic = document.getElementById('mosaic');
+const mosaicSrcs = IMAGES.slice(1, 7);
+mosaicSrcs.forEach((src,i)=>{
+  const d=document.createElement('div');
+  d.className='m-item'+(i===0?' tall':'');
+  const img=document.createElement('img');
+  img.src=src; img.alt='Photo '+(i+2); img.loading='lazy';
+  d.appendChild(img); mosaic.appendChild(d);
+});
+
+// Photo grid
+const pg = document.getElementById('photo-grid');
+IMAGES.slice(7).forEach((src,i)=>{
+  const d=document.createElement('div'); d.className='pg-item';
+  const img=document.createElement('img');
+  img.src=src; img.alt='Photo '+(i+8); img.loading='lazy';
+  d.appendChild(img); pg.appendChild(d);
+});
+</script>
+</body>
+</html>

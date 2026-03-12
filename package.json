@@ -1,0 +1,12 @@
+{
+  "name": "random-property-websites",
+  "version": "1.0.0",
+  "description": "Property listing marketplace with era-specific HTML layouts",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="description" content="892 Elm Street, Portland OR - 3 Bed Craftsman Bungalow for sale at $785,000">
+<title>892 Elm Street Portland OR 97201 | Pacific Homes Realty</title>
+<style>
+/* ── 2003 Web 2.0 — CSS floats, gradients, glossy ── */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #e8eef4; font-family: Verdana, Arial, sans-serif; font-size: 13px; color: #333; }
+a { color: #1a5f9e; text-decoration: none; }
+a:hover { text-decoration: underline; color: #c0392b; }
+
+/* Wrapper */
+#wrapper { width: 940px; margin: 0 auto; }
+
+/* Header */
+#header {
+  background: linear-gradient(to bottom, #2e6da4 0%, #1a4a7a 60%, #16406b 100%);
+  padding: 0;
+  border-radius: 0 0 6px 6px;
+}
+#header-inner { display: flex; align-items: center; justify-content: space-between; padding: 12px 20px; }
+#logo { color: #fff; font-size: 22px; font-weight: bold; font-family: Georgia, serif; letter-spacing: -0.5px; text-shadow: 1px 1px 3px rgba(0,0,0,.4); }
+#logo span { color: #7ec8f5; }
+#header-tagline { color: #a8d4f0; font-size: 11px; margin-top: 2px; }
+#header-search { display: flex; gap: 6px; align-items: center; }
+#header-search input { padding: 6px 10px; border: 1px solid #7ec8f5; border-radius: 12px; font-size: 12px; width: 200px; background: rgba(255,255,255,.9); }
+#header-search button { background: linear-gradient(to bottom, #f0a500, #d08000); border: 1px solid #b06a00; color: #fff; font-weight: bold; font-size: 12px; padding: 6px 14px; border-radius: 12px; cursor: pointer; text-shadow: 0 1px 1px rgba(0,0,0,.3); }
+#header-search button:hover { background: linear-gradient(to bottom, #ffb820, #e09000); }
+
+/* Nav bar */
+#nav {
+  background: linear-gradient(to bottom, #2a5c8a, #1e4468);
+  border-top: 1px solid #3a7ac0;
+}
+#nav ul { list-style: none; display: flex; }
+#nav ul li a { display: block; color: #d4e8f8; font-size: 12px; font-weight: bold; padding: 8px 18px; border-right: 1px solid #3a7ac0; }
+#nav ul li a:hover { background: rgba(255,255,255,.12); color: #fff; text-decoration: none; }
+#nav ul li.active a { background: rgba(255,255,255,.18); color: #fff; }
+
+/* Breadcrumb */
+#breadcrumb { background: #f0f4f8; border-bottom: 1px solid #d0dce8; padding: 6px 0; font-size: 11px; color: #666; }
+#breadcrumb a { color: #1a5f9e; }
+
+/* Content layout — float-based */
+#content-wrap { display: block; padding: 14px 0; overflow: hidden; }
+#sidebar { float: left; width: 210px; }
+#main { float: left; width: 716px; padding-left: 14px; }
+.clearfix::after { content: ''; display: table; clear: both; }
+
+/* Sidebar */
+.sidebar-box {
+  background: #fff;
+  border: 1px solid #c8d8e8;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+.sidebar-box-title {
+  background: linear-gradient(to bottom, #3a7ac0, #2a5c8a);
+  color: #fff; font-size: 12px; font-weight: bold;
+  padding: 7px 10px; border-radius: 5px 5px 0 0;
+}
+.sidebar-box-body { padding: 10px; }
+
+/* Glossy price pill */
+.price-pill {
+  background: linear-gradient(to bottom, #f5f5f5, #e0e0e0);
+  border: 2px solid #1a5f9e;
+  border-radius: 20px;
+  text-align: center;
+  padding: 10px 6px;
+  margin-bottom: 10px;
+  box-shadow: 0 2px 4px rgba(0,0,0,.15), inset 0 1px 0 rgba(255,255,255,.8);
+}
+.price-pill .amount { font-size: 22px; font-weight: bold; color: #1a5f9e; font-family: Georgia, serif; }
+.price-pill .label  { font-size: 10px; color: #666; text-transform: uppercase; letter-spacing: 1px; }
+.price-pill .psf    { font-size: 11px; color: #888; margin-top: 2px; }
+
+/* Definition list for details */
+dl.prop-details { margin: 0; }
+dl.prop-details dt { float: left; clear: left; width: 88px; font-weight: bold; color: #555; font-size: 11px; padding: 4px 0; border-bottom: 1px dotted #e0e8f0; }
+dl.prop-details dd { margin-left: 94px; font-size: 11px; padding: 4px 0; border-bottom: 1px dotted #e0e8f0; color: #333; }
+dl.prop-details dt:last-of-type, dl.prop-details dd:last-of-type { border-bottom: none; }
+
+/* Glossy buttons */
+.btn-glossy {
+  display: block; width: 100%; margin-bottom: 7px; padding: 8px 0;
+  text-align: center; border-radius: 5px; font-size: 12px; font-weight: bold;
+  cursor: pointer; border: none; font-family: Verdana, sans-serif;
+  box-shadow: 0 2px 3px rgba(0,0,0,.2), inset 0 1px 0 rgba(255,255,255,.4);
+  text-shadow: 0 1px 1px rgba(0,0,0,.3);
+}
+.btn-green  { background: linear-gradient(to bottom, #5cb85c, #3d9c3d); color: #fff; border: 1px solid #2d7c2d; }
+.btn-green:hover { background: linear-gradient(to bottom, #6cc86c, #4dac4d); text-decoration: none; }
+.btn-orange { background: linear-gradient(to bottom, #f0a030, #c87010); color: #fff; border: 1px solid #a05000; }
+.btn-orange:hover { background: linear-gradient(to bottom, #ffb040, #d88020); text-decoration: none; }
+.btn-blue   { background: linear-gradient(to bottom, #4a90d0, #1a5f9e); color: #fff; border: 1px solid #144878; }
+.btn-blue:hover   { background: linear-gradient(to bottom, #5aa0e0, #2a6fae); text-decoration: none; }
+
+/* Main area */
+.listing-title-bar {
+  background: linear-gradient(to bottom, #f8f8f8, #efefef);
+  border: 1px solid #d0d8e0;
+  border-radius: 6px;
+  padding: 12px 16px;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.listing-title-bar h1 { font-size: 18px; color: #1a3a5a; font-family: Georgia, serif; }
+.listing-title-bar .mls { font-size: 11px; color: #888; margin-top: 3px; }
+.listing-title-bar .status-badge { background: #2ecc71; color: #fff; font-size: 11px; font-weight: bold; padding: 3px 10px; border-radius: 10px; }
+
+/* Photo strip */
+#photo-hero { width: 100%; height: 310px; border-radius: 6px; overflow: hidden; border: 1px solid #c8d8e8; margin-bottom: 10px; background: #ddd; position: relative; }
+#photo-hero img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.photo-strip-wrap { overflow-x: auto; margin-bottom: 14px; padding-bottom: 4px; }
+.photo-strip-wrap::-webkit-scrollbar { height: 6px; }
+.photo-strip-wrap::-webkit-scrollbar-thumb { background: #aaa; border-radius: 3px; }
+#photo-strip { display: flex; gap: 6px; width: max-content; }
+#photo-strip img { width: 100px; height: 70px; object-fit: cover; border: 2px solid #c8d8e8; border-radius: 4px; cursor: pointer; flex-shrink: 0; transition: border-color .2s; }
+#photo-strip img:hover { border-color: #1a5f9e; }
+
+/* Tabs */
+.tabs { display: flex; border-bottom: 2px solid #1a5f9e; margin-bottom: 14px; }
+.tab {
+  padding: 8px 18px; font-size: 12px; font-weight: bold; cursor: pointer;
+  background: linear-gradient(to bottom, #f0f4f8, #e0e8f0);
+  border: 1px solid #c8d8e8; border-bottom: none;
+  border-radius: 5px 5px 0 0; margin-right: 3px; color: #555;
+}
+.tab.active { background: linear-gradient(to bottom, #fff, #f8f8f8); color: #1a5f9e; border-color: #1a5f9e; border-bottom: 2px solid #fff; margin-bottom: -2px; }
+
+/* Content section boxes */
+.content-box {
+  background: #fff; border: 1px solid #d0dce8; border-radius: 6px;
+  padding: 14px 16px; margin-bottom: 14px;
+}
+.content-box h3 { font-size: 13px; color: #1a3a5a; border-bottom: 1px solid #e0e8f0; padding-bottom: 6px; margin-bottom: 10px; font-family: Georgia, serif; }
+.description-text { font-size: 13px; line-height: 1.75; color: #444; }
+
+/* Features two-column */
+.features-grid { display: flex; flex-wrap: wrap; }
+.feature-item { width: 50%; font-size: 12px; padding: 4px 0; color: #444; }
+.feature-item::before { content: "✔ "; color: #2ecc71; font-weight: bold; }
+
+/* Agent card */
+.agent-card-inner { display: flex; align-items: flex-start; gap: 12px; }
+.agent-avatar { width: 56px; height: 56px; border-radius: 50%; background: linear-gradient(135deg, #3a7ac0, #1a4a7a); display: flex; align-items: center; justify-content: center; color: #fff; font-size: 22px; font-family: Georgia, serif; font-weight: bold; flex-shrink: 0; }
+.agent-info { flex: 1; }
+.agent-name { font-weight: bold; font-size: 13px; color: #1a3a5a; }
+.agent-office { font-size: 11px; color: #888; margin: 2px 0; }
+.agent-phone { font-size: 13px; font-weight: bold; color: #1a5f9e; margin-top: 4px; }
+
+/* Footer */
+#footer { background: linear-gradient(to bottom, #2a5c8a, #1a3a5a); color: #a8c8e8; font-size: 11px; text-align: center; padding: 16px; border-radius: 6px 6px 0 0; margin-top: 14px; }
+#footer a { color: #7ec8f5; }
+</style>
+</head>
+<body>
+<div id="wrapper">
+
+  <!-- HEADER -->
+  <div id="header">
+    <div id="header-inner">
+      <div>
+        <div id="logo">Pacific<span>Homes</span> Realty</div>
+        <div id="header-tagline">Oregon &amp; Washington's Trusted Property Marketplace Since 2001</div>
+      </div>
+      <div id="header-search">
+        <input type="text" placeholder="City, ZIP, or address...">
+        <button>Search</button>
+      </div>
+    </div>
+    <nav id="nav">
+      <ul>
+        <li><a href="/index.html">Home</a></li>
+        <li class="active"><a href="#">Buy</a></li>
+        <li><a href="#">Sell</a></li>
+        <li><a href="#">Rentals</a></li>
+        <li><a href="#">Mortgage</a></li>
+        <li><a href="#">Find an Agent</a></li>
+        <li><a href="#">Market Reports</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- BREADCRUMB -->
+  <div id="breadcrumb">
+    <div style="padding:0 4px;">
+      <a href="/index.html">Home</a> &rsaquo;
+      <a href="#">Oregon</a> &rsaquo;
+      <a href="#">Portland</a> &rsaquo;
+      <a href="#">97201</a> &rsaquo;
+      892 Elm Street
+    </div>
+  </div>
+
+  <!-- CONTENT -->
+  <div id="content-wrap" class="clearfix">
+
+    <!-- SIDEBAR -->
+    <div id="sidebar">
+
+      <!-- Price -->
+      <div class="sidebar-box">
+        <div class="sidebar-box-title">Listing Price</div>
+        <div class="sidebar-box-body">
+          <div class="price-pill">
+            <div class="label">Asking Price</div>
+            <div class="amount">$785,000</div>
+            <div class="psf">$558 / sq ft</div>
+          </div>
+          <a href="#" class="btn-glossy btn-green">✉ Email Agent</a>
+          <a href="#" class="btn-glossy btn-orange">📅 Schedule Showing</a>
+          <a href="#" class="btn-glossy btn-blue">📞 (503) 555-0143</a>
+        </div>
+      </div>
+
+      <!-- Key Facts -->
+      <div class="sidebar-box">
+        <div class="sidebar-box-title">Key Facts</div>
+        <div class="sidebar-box-body">
+          <dl class="prop-details">
+            <dt>Beds</dt>          <dd>3</dd>
+            <dt>Baths</dt>         <dd>2</dd>
+            <dt>Sq Ft</dt>         <dd>1,406</dd>
+            <dt>Year Built</dt>    <dd>1924</dd>
+            <dt>Lot</dt>           <dd>5,000 sqft</dd>
+            <dt>Garage</dt>        <dd>1-Car</dd>
+            <dt>Type</dt>          <dd>Craftsman</dd>
+            <dt>Taxes</dt>         <dd>$7,200/yr</dd>
+            <dt>HOA</dt>           <dd>None</dd>
+            <dt>MLS #</dt>         <dd>PH-2003-0892</dd>
+          </dl>
+        </div>
+      </div>
+
+      <!-- Agent -->
+      <div class="sidebar-box">
+        <div class="sidebar-box-title">Listing Agent</div>
+        <div class="sidebar-box-body">
+          <div class="agent-card-inner">
+            <div class="agent-avatar">T</div>
+            <div class="agent-info">
+              <div class="agent-name">Tom Greenfield</div>
+              <div class="agent-office">Pacific Homes Realty</div>
+              <div class="agent-office">Lic# OR-039281</div>
+              <div class="agent-phone">(503) 555-0143</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div style="font-size:11px;color:#888;text-align:center;padding:4px 0;">
+        <a href="/index.html">&laquo; Back to Listings</a>
+      </div>
+
+    </div><!-- /sidebar -->
+
+    <!-- MAIN -->
+    <div id="main">
+
+      <!-- Title bar -->
+      <div class="listing-title-bar">
+        <div>
+          <h1>892 Elm Street, Portland, OR 97201</h1>
+          <div class="mls">MLS# PH-2003-0892 &bull; Listed 3 days ago &bull; 47 views today</div>
+        </div>
+        <span class="status-badge">Active</span>
+      </div>
+
+      <!-- Hero photo -->
+      <div id="photo-hero">
+        <img id="hero-img" src="" alt="892 Elm Street main photo">
+      </div>
+
+      <!-- Photo strip -->
+      <div class="photo-strip-wrap">
+        <div id="photo-strip"></div>
+      </div>
+
+      <!-- Tabs -->
+      <div class="tabs">
+        <div class="tab active">Overview</div>
+        <div class="tab">Details</div>
+        <div class="tab">Map &amp; Schools</div>
+        <div class="tab">History</div>
+      </div>
+
+      <!-- Description -->
+      <div class="content-box">
+        <h3>About This Property</h3>
+        <p class="description-text">
+          Charming <strong>Craftsman Bungalow</strong> in the heart of Portland's beloved Ladd's Addition neighborhood.
+          Built in 1924, this meticulously maintained 3-bedroom home retains original period details including
+          exposed rafter tails, craftsman columns, a cedar-lined closets, and built-in bookcases flanking a
+          functioning river-rock fireplace. The updated kitchen preserves the bungalow aesthetic with
+          shaker cabinets and butcher-block countertops, while adding modern efficiency with stainless appliances.
+          <br><br>
+          The private backyard garden features mature raised beds, a flagstone patio, and a single-car detached
+          garage converted to a versatile studio — perfect for a home office, art studio, or guest space.
+          Just two blocks from Ladd Circle Park and a 10-minute bike ride to Powell's Books.
+        </p>
+      </div>
+
+      <!-- Features -->
+      <div class="content-box">
+        <h3>Features &amp; Amenities</h3>
+        <div class="features-grid">
+          <div class="feature-item">Original hardwood floors</div>
+          <div class="feature-item">River-rock wood fireplace</div>
+          <div class="feature-item">Built-in bookcases</div>
+          <div class="feature-item">Updated kitchen</div>
+          <div class="feature-item">Detached studio/garage</div>
+          <div class="feature-item">Raised-bed vegetable garden</div>
+          <div class="feature-item">Cedar-lined closets</div>
+          <div class="feature-item">New roof (2021)</div>
+          <div class="feature-item">Updated electrical panel</div>
+          <div class="feature-item">Period craftsman columns</div>
+        </div>
+      </div>
+
+    </div><!-- /main -->
+  </div><!-- /content-wrap -->
+
+  <!-- FOOTER -->
+  <div id="footer">
+    &copy; 2003&ndash;2008 Pacific Homes Realty. All rights reserved.<br>
+    <a href="/index.html">Home</a> &bull;
+    <a href="#">Privacy Policy</a> &bull;
+    <a href="#">Terms of Use</a> &bull;
+    <a href="#">Contact Us</a>
+  </div>
+
+</div><!-- /wrapper -->
+
+<script>
+const IMAGES = __IMAGES_JSON__;
+
+// Hero
+const hero = document.getElementById('hero-img');
+if (IMAGES[0]) hero.src = IMAGES[0];
+
+// Photo strip
+const strip = document.getElementById('photo-strip');
+IMAGES.slice(1).forEach((src, i) => {
+  const img = document.createElement('img');
+  img.src = src;
+  img.alt = 'Photo ' + (i + 2);
+  img.onclick = () => { hero.src = src; };
+  strip.appendChild(img);
+});
+
+// Fake tab click
+document.querySelectorAll('.tab').forEach(t => {
+  t.addEventListener('click', function() {
+    document.querySelectorAll('.tab').forEach(x => x.classList.remove('active'));
+    this.classList.add('active');
+  });
+});
+</script>
+</body>
+</html>

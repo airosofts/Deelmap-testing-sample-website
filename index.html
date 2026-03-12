@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PropertyVerse — Design Through the Ages Marketplace</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;1,500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --bg:      #07070f;
+    --surface: #10101c;
+    --s2:      #18182a;
+    --border:  rgba(255,255,255,0.07);
+    --text:    #ebebf8;
+    --muted:   #7070a0;
+    --accent:  #7c6ef5;
+    --accent2: #a78bfa;
+    --gold:    #e8c97e;
+    --green:   #4ade80;
+  }
+
+  html { scroll-behavior: smooth; }
+  body { background: var(--bg); color: var(--text); font-family: 'Inter', system-ui, sans-serif; }
+
+  /* ── NAV ── */
+  nav {
+    position: sticky; top: 0; z-index: 100;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 56px; height: 68px;
+    background: rgba(7,7,15,.85); backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--border);
+  }
+  .nav-logo { font-weight: 800; font-size: 20px; letter-spacing: -0.8px;
+    background: linear-gradient(135deg, var(--accent2), var(--gold));
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+  .nav-right { display: flex; align-items: center; gap: 28px; }
+  .nav-right a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 500; transition: color .2s; }
+  .nav-right a:hover { color: var(--text); }
+  .nav-count { background: var(--s2); border: 1px solid var(--border); color: var(--muted);
+    font-size: 12px; padding: 5px 14px; border-radius: 100px; }
+
+  /* ── HERO ── */
+  .hero {
+    padding: 96px 56px 80px; text-align: center; position: relative; overflow: hidden;
+  }
+  .hero::before {
+    content: ''; position: absolute; inset: 0;
+    background: radial-gradient(ellipse 90% 70% at 50% -10%, rgba(124,110,245,.18), transparent 65%);
+    pointer-events: none;
+  }
+  .hero-tag {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(124,110,245,.1); color: var(--accent2);
+    border: 1px solid rgba(124,110,245,.25);
+    font-size: 12px; font-weight: 600; padding: 6px 16px; border-radius: 100px;
+    letter-spacing: .8px; text-transform: uppercase; margin-bottom: 28px;
+  }
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 6vw, 76px); font-weight: 700; line-height: 1.08;
+    margin-bottom: 22px;
+  }
+  .hero h1 em { font-style: italic; color: var(--accent2); }
+  .hero p { font-size: 18px; color: var(--muted); max-width: 580px; margin: 0 auto 52px; line-height: 1.7; }
+
+  .hero-nums { display: flex; justify-content: center; gap: 56px; }
+  .hn-val   { font-size: 32px; font-weight: 800; color: var(--gold); display: block; }
+  .hn-label { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .8px; margin-top: 3px; display: block; }
+
+  /* ── FILTER BAR ── */
+  .filters {
+    display: flex; align-items: center; gap: 10px; padding: 18px 56px;
+    border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
+    overflow-x: auto; white-space: nowrap;
+  }
+  .filters-label { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .7px; margin-right: 4px; flex-shrink: 0; }
+  .f-chip {
+    background: var(--surface); border: 1px solid var(--border); color: var(--muted);
+    font-size: 13px; padding: 7px 18px; border-radius: 100px; cursor: pointer;
+    transition: all .2s; flex-shrink: 0; font-family: inherit;
+  }
+  .f-chip:hover, .f-chip.active { border-color: var(--accent); color: var(--text); background: var(--s2); }
+
+  /* ── GRID ── */
+  .grid-section { padding: 52px 56px 80px; }
+  .grid-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 36px; }
+  .grid-count { font-size: 14px; color: var(--muted); }
+  .grid-count strong { color: var(--text); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 24px; }
+
+  /* ── CARD ── */
+  .card {
+    display: block; text-decoration: none; color: inherit;
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 20px; overflow: hidden; position: relative;
+    transition: transform .25s, border-color .25s, box-shadow .25s;
+  }
+  .card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(124,110,245,.35);
+    box-shadow: 0 24px 64px rgba(0,0,0,.55), 0 0 0 1px rgba(124,110,245,.12);
+  }
+
+  .card-era-badge {
+    position: absolute; top: 14px; left: 14px; z-index: 2;
+    background: rgba(0,0,0,.72); backdrop-filter: blur(10px);
+    color: #fff; font-size: 10px; font-weight: 700; padding: 4px 11px;
+    border-radius: 100px; letter-spacing: .6px; text-transform: uppercase;
+    border: 1px solid rgba(255,255,255,.13);
+  }
+
+  .card-img {
+    height: 228px; overflow: hidden; background: var(--s2); position: relative;
+  }
+  .card-img img {
+    width: 100%; height: 100%; object-fit: cover;
+    transition: transform .55s ease; display: block;
+  }
+  .card:hover .card-img img { transform: scale(1.06); }
+  .card-img-placeholder {
+    width: 100%; height: 100%;
+    background: linear-gradient(135deg, #16162a 0%, #2a1a42 100%);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 40px; color: rgba(255,255,255,.1);
+  }
+
+  .card-body { padding: 22px 24px 24px; }
+  .card-price { font-size: 24px; font-weight: 800; color: var(--gold); margin-bottom: 5px; }
+  .card-addr  { font-size: 16px; font-weight: 600; color: var(--text); margin-bottom: 2px; }
+  .card-city  { font-size: 13px; color: var(--muted); margin-bottom: 16px; }
+  .card-stats { display: flex; gap: 16px; font-size: 13px; color: var(--muted); margin-bottom: 14px; flex-wrap: wrap; }
+  .card-stats span { display: flex; align-items: center; gap: 5px; }
+  .card-type {
+    display: inline-block; font-size: 11px; font-weight: 700; color: var(--accent);
+    background: rgba(124,110,245,.1); padding: 4px 12px; border-radius: 100px;
+    border: 1px solid rgba(124,110,245,.2); text-transform: uppercase; letter-spacing: .5px;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    border-top: 1px solid var(--border); padding: 44px 56px;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .foot-logo { font-weight: 800; font-size: 18px;
+    background: linear-gradient(135deg, var(--accent2), var(--gold));
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+  footer p { font-size: 13px; color: var(--muted); }
+
+  @media(max-width:768px){
+    nav, .hero, .filters, .grid-section, footer { padding-left: 20px; padding-right: 20px; }
+    .hero-nums { gap: 28px; }
+    .grid { grid-template-columns: 1fr; }
+    footer { flex-direction: column; gap: 12px; text-align: center; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">PropertyVerse</div>
+  <div class="nav-right">
+    <a href="#">Buy</a>
+    <a href="#">Sell</a>
+    <a href="#">Agents</a>
+    <span class="nav-count">14 Listings</span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-tag">✦ Design Through the Ages</div>
+  <h1>Every Home Tells<br><em>a Different Story</em></h1>
+  <p>Explore extraordinary properties — each showcased in its own era-defining web design, from 1995 to 2026.</p>
+  <div class="hero-nums">
+    <div>
+      <span class="hn-val">14</span>
+      <span class="hn-label">Listings</span>
+    </div>
+    <div>
+      <span class="hn-val">14</span>
+      <span class="hn-label">Design Eras</span>
+    </div>
+    <div>
+      <span class="hn-val">US</span>
+      <span class="hn-label">Locations</span>
+    </div>
+  </div>
+</section>
+
+<!-- FILTERS -->
+<div class="filters">
+  <span class="filters-label">Era:</span>
+  <button class="f-chip active">All Listings</button>
+  <button class="f-chip">90s Classic</button>
+  <button class="f-chip">2026 Modern</button>
+</div>
+
+<!-- GRID -->
+<div class="grid-section">
+  <div class="grid-header">
+    <p class="grid-count"><strong>14</strong> properties found</p>
+  </div>
+
+  <div class="grid">
+
+    <!-- Card 1: 1995 Victorian -->
+    <a href="victorian-4bd-1847-maple-ave-san-francisco/index.html" class="card">
+      <div class="card-era-badge">1995 Classic Web</div>
+      <div class="card-img" id="card-img-0">
+        <div class="card-img-placeholder">🏠</div>
+      </div>
+      <div class="card-body">
+        <div class="card-price">$2,850,000</div>
+        <div class="card-addr">1847 Maple Avenue</div>
+        <div class="card-city">San Francisco, CA 94117</div>
+        <div class="card-stats">
+          <span>🛏 4 bd</span>
+          <span>🚿 3 ba</span>
+          <span>📐 2,840 sqft</span>
+        </div>
+        <span class="card-type">Victorian House</span>
+      </div>
+    </a>
+
+    <!-- Card 2: 2026 Modern -->
+    <a href="modern-3bd-42-horizon-dr-san-jose/index.html" class="card">
+      <div class="card-era-badge">2026 Ultra Modern</div>
+      <div class="card-img" id="card-img-1">
+        <div class="card-img-placeholder">🏠</div>
+      </div>
+      <div class="card-body">
+        <div class="card-price">$2,250,000</div>
+        <div class="card-addr">42 Horizon Drive</div>
+        <div class="card-city">San Jose, CA 95134</div>
+        <div class="card-stats">
+          <span>🛏 3 bd</span>
+          <span>🚿 2 ba</span>
+          <span>📐 2,180 sqft</span>
+        </div>
+        <span class="card-type">Smart Home</span>
+      </div>
+    </a>
+
+    <!-- Card 3: 2003 Web 2.0 -->
+    <a href="craftsman-3bd-892-elm-st-portland/index.html" class="card">
+      <div class="card-era-badge">2003 Web 2.0</div>
+      <div class="card-img" id="card-img-2">
+        <div class="card-img-placeholder">🏠</div>
+      </div>
+      <div class="card-body">
+        <div class="card-price">$785,000</div>
+        <div class="card-addr">892 Elm Street</div>
+        <div class="card-city">Portland, OR 97201</div>
+        <div class="card-stats">
+          <span>🛏 3 bd</span>
+          <span>🚿 2 ba</span>
+          <span>📐 1,406 sqft</span>
+        </div>
+        <span class="card-type">Craftsman Bungalow</span>
+      </div>
+    </a>
+
+    <!-- Card 4: 2008 Portal -->
+    <a href="colonial-5bd-341-oak-lane-boston/index.html" class="card">
+      <div class="card-era-badge">2008 Real Estate Portal</div>
+      <div class="card-img" id="card-img-3">
+        <div class="card-img-placeholder">🏠</div>
+      </div>
+      <div class="card-body">
+        <div class="card-price">$2,100,000</div>
+        <div class="card-addr">341 Oak Lane</div>
+        <div class="card-city">Boston, MA 02115</div>
+        <div class="card-stats">
+          <span>🛏 5 bd</span>
+          <span>🚿 3.5 ba</span>
+          <span>📐 2,600 sqft</span>
+        </div>
+        <span class="card-type">Federal Colonial</span>
+      </div>
+    </a>
+
+    <!-- Card 5: 2023 Editorial -->
+    <a href="loft-2bd-88-industrial-ave-chicago/index.html" class="card">
+      <div class="card-era-badge">2023 Bold Editorial</div>
+      <div class="card-img" id="card-img-4">
+        <div class="card-img-placeholder">🏠</div>
+      </div>
+      <div class="card-body">
+        <div class="card-price">$485,000</div>
+        <div class="card-addr">88 Industrial Avenue #4B</div>
+        <div class="card-city">Chicago, IL 60607</div>
+        <div class="card-stats">
+          <span>🛏 2 bd</span>
+          <span>🚿 2 ba</span>
+          <span>📐 1,840 sqft</span>
+        </div>
+        <span class="card-type">Industrial Loft</span>
+      </div>
+    </a>
+
+    <!-- Card 6: 2025 Bento -->
+    <a href="ranch-4bd-520-sunset-blvd-scottsdale/index.html" class="card">
+      <div class="card-era-badge">2025 Bento Grid</div>
+      <div class="card-img" id="card-img-5"><div class="card-img-placeholder">🏠</div></div>
+      <div class="card-body">
+        <div class="card-price">$1,875,000</div>
+        <div class="card-addr">520 Sunset Boulevard</div>
+        <div class="card-city">Scottsdale, AZ 85251</div>
+        <div class="card-stats"><span>🛏 4 bd</span><span>🚿 3 ba</span><span>📐 2,996 sqft</span></div>
+        <span class="card-type">Desert Ranch</span>
+      </div>
+    </a>
+
+    <!-- Card 7: 2011 Pinterest -->
+    <a href="townhouse-3bd-77-park-row-new-york/index.html" class="card">
+      <div class="card-era-badge">2011 Pinterest Era</div>
+      <div class="card-img" id="card-img-6"><div class="card-img-placeholder">🏠</div></div>
+      <div class="card-body">
+        <div class="card-price">$1,450,000</div>
+        <div class="card-addr">77 Park Row, #12A</div>
+        <div class="card-city">Manhattan, NY 10038</div>
+        <div class="card-stats"><span>🛏 3 bd</span><span>🚿 2 ba</span><span>📐 1,620 sqft</span></div>
+        <span class="card-type">Co-op Apartment</span>
+      </div>
+    </a>
+
+    <!-- Card 8: 2018 Luxury Dark -->
+    <a href="midcentury-4bd-1230-canyon-rd-los-angeles/index.html" class="card">
+      <div class="card-era-badge">2018 Luxury Dark</div>
+      <div class="card-img" id="card-img-7"><div class="card-img-placeholder">🏠</div></div>
+      <div class="card-body">
+        <div class="card-price">$3,200,000</div>
+        <div class="card-addr">1230 Canyon Road</div>
+        <div class="card-city">Laurel Canyon, CA 90046</div>
+        <div class="card-stats"><span>🛏 4 bd</span><span>🚿 3.5 ba</span><span>📐 3,100 sqft</span></div>
+        <span class="card-type">Mid-Century Modern</span>
+      </div>
+    </a>
+
+    <!-- Card 9: 2022 Claymorphism -->
+    <a href="farmhouse-5bd-302-creek-rd-nashville/index.html" class="card">
+      <div class="card-era-badge">2022 Claymorphism</div>
+      <div class="card-img" id="card-img-8"><div class="card-img-placeholder">🏠</div></div>
+      <div class="card-body">
+        <div class="card-price">$2,400,000</div>
+        <div class="card-addr">302 Creek Road</div>
+        <div class="card-city">Nashville, TN 37215</div>
+        <div class="card-stats"><span>🛏 5 bd</span><span>🚿 4 ba</span><span>📐 4,200 sqft</span></div>
+        <span class="card-type">Modern Farmhouse</span>
+      </div>
+    </a>
+
+    <!-- Card 10: 2019 Glassmorphism -->
+    <a href="condo-2bd-88-harbor-view-miami/index.html" class="card">
+      <div class="card-era-badge">2019 Glassmorphism</div>
+      <div class="card-img" id="card-img-9"><div class="card-img-placeholder">🏠</div></div>
+      <div class="card-body">
+        <div class="card-price">$1,750,000</div>
+        <div class="card-addr">88 Harbor View Dr #3201</div>
+        <div class="card-city">Brickell, Miami FL 33131</div>
+        <div class="card-stats"><span>🛏 2 bd</span><span>🚿 2 ba</span><span>📐 1,620 sqft</span></div>
+        <span class="card-type">Luxury Condo</span>
+      </div>
+    </a>
+
+    <!-- Card 11: 2015 Parallax Hero -->
+    <a href="tudor-4bd-14-oak-park-chicago/index.html" class="card">
+      <div class="card-era-badge">2015 Parallax Hero</div>
+      <div class="card-img" id="card-img-10"><div class="card-img-placeholder">🏠</div></div>
+      <div class="card-body">
+        <div class="card-price">$1,190,000</div>
+        <div class="card-addr">14 Oak Park Avenue</div>
+        <div class="card-city">Oak Park, Chicago IL 60302</div>
+        <div class="card-stats"><span>🛏 4 bd</span><span>🚿 3 ba</span><span>📐 2,880 sqft</span></div>
+        <span class="card-type">Tudor Revival</span>
+      </div>
+    </a>
+
+    <!-- Card 12: 2020 Neumorphism -->
+    <a href="penthouse-3bd-900-skyline-dr-seattle/index.html" class="card">
+      <div class="card-era-badge">2020 Neumorphism</div>
+      <div class="card-img" id="card-img-11"><div class="card-img-placeholder">🏠</div></div>
+      <div class="card-body">
+        <div class="card-price">$3,400,000</div>
+        <div class="card-addr">900 Skyline Drive, PH1</div>
+        <div class="card-city">First Hill, Seattle WA 98101</div>
+        <div class="card-stats"><span>🛏 3 bd</span><span>🚿 3.5 ba</span><span>📐 2,400 sqft</span></div>
+        <span class="card-type">Penthouse</span>
+      </div>
+    </a>
+
+    <!-- Card 13: 2016 Split-Screen -->
+    <a href="adobe-4bd-550-mesa-trail-santa-fe/index.html" class="card">
+      <div class="card-era-badge">2016 Split-Screen</div>
+      <div class="card-img" id="card-img-12"><div class="card-img-placeholder">🏠</div></div>
+      <div class="card-body">
+        <div class="card-price">$1,650,000</div>
+        <div class="card-addr">550 Mesa Trail</div>
+        <div class="card-city">Santa Fe, NM 87501</div>
+        <div class="card-stats"><span>🛏 4 bd</span><span>🚿 3 ba</span><span>📐 3,200 sqft</span></div>
+        <span class="card-type">Adobe Pueblo Revival</span>
+      </div>
+    </a>
+
+    <!-- Card 14: 2024 Gradient Mesh -->
+    <a href="beach-3bd-22-ocean-walk-malibu/index.html" class="card">
+      <div class="card-era-badge">2024 Gradient Mesh</div>
+      <div class="card-img" id="card-img-13"><div class="card-img-placeholder">🏠</div></div>
+      <div class="card-body">
+        <div class="card-price">$8,500,000</div>
+        <div class="card-addr">22 Ocean Walk</div>
+        <div class="card-city">Malibu, CA 90265</div>
+        <div class="card-stats"><span>🛏 3 bd</span><span>🚿 3.5 ba</span><span>📐 4,000 sqft</span></div>
+        <span class="card-type">Beachfront</span>
+      </div>
+    </a>
+
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-logo">PropertyVerse</div>
+  <p>&copy; 2026 PropertyVerse Marketplace. All rights reserved.</p>
+</footer>
+
+
+<script>
+// Images injected by server.js — random picks every page load
+const IMAGES = __IMAGES_JSON__;
+
+[0,1,2,3,4,5,6,7,8,9,10,11,12,13].forEach(i => {
+  const wrap = document.getElementById('card-img-' + i);
+  const src  = IMAGES[i];
+  if (wrap && src) {
+    const img = document.createElement('img');
+    img.src = src;
+    img.alt = 'Property';
+    img.loading = 'lazy';
+    wrap.innerHTML = '';
+    wrap.appendChild(img);
+  }
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1200">
+<title>341 Oak Lane Boston MA 02115 | MLS #BOS-08-3412 | NorthEast Homes</title>
+<meta name="keywords" content="Boston real estate, 341 Oak Lane, Back Bay, 5 bedroom home for sale, MLS BOS083412">
+<style>
+/* ── 2008 Traditional Portal — 3-column, table data, map widget ── */
+*, *::before, *::after { box-sizing: border-box; }
+body { background: #f2f2f2; font-family: Arial, Helvetica, sans-serif; font-size: 13px; color: #333; margin: 0; padding: 0; }
+a { color: #005a9c; }
+a:hover { color: #c00; text-decoration: underline; }
+
+/* Portal wrapper */
+#portal-wrap { width: 980px; margin: 0 auto; background: #fff; border: 1px solid #ccc; }
+
+/* Header */
+#portal-header { background: #00448a; padding: 0; }
+#portal-header-inner { display: flex; align-items: stretch; }
+#portal-logo-area { padding: 10px 20px; border-right: 1px solid #005aaa; }
+#portal-logo-area .logo-text { color: #fff; font-size: 20px; font-weight: bold; letter-spacing: -0.5px; }
+#portal-logo-area .logo-text span { color: #f0c040; }
+#portal-logo-area .logo-sub { color: #88bbdd; font-size: 10px; margin-top: 2px; }
+#portal-search-bar { flex: 1; display: flex; align-items: center; padding: 10px 16px; gap: 8px; }
+#portal-search-bar input { flex: 1; padding: 7px 10px; border: 1px solid #0070cc; border-radius: 3px; font-size: 13px; }
+#portal-search-bar select { padding: 7px 6px; border: 1px solid #0070cc; border-radius: 3px; font-size: 12px; }
+#portal-search-bar button { background: #f0c040; color: #333; font-weight: bold; font-size: 13px; padding: 7px 18px; border: 1px solid #c08800; border-radius: 3px; cursor: pointer; }
+#portal-account { padding: 10px 16px; border-left: 1px solid #005aaa; display: flex; flex-direction: column; justify-content: center; gap: 4px; }
+#portal-account a { color: #88ccff; font-size: 12px; display: block; }
+
+/* Portal Nav */
+#portal-nav { background: #003570; border-bottom: 3px solid #f0c040; }
+#portal-nav ul { list-style: none; display: flex; margin: 0; padding: 0; }
+#portal-nav ul li a { display: block; color: #cce4ff; font-size: 12px; font-weight: bold; padding: 9px 16px; border-right: 1px solid #004a90; }
+#portal-nav ul li a:hover { background: #004a90; color: #fff; text-decoration: none; }
+#portal-nav ul li.current a { background: #f0c040; color: #003570; }
+
+/* Breadcrumb */
+#breadcrumb { background: #e8f0f8; border-bottom: 1px solid #c8d8e8; padding: 6px 14px; font-size: 11px; }
+#breadcrumb a { color: #005a9c; }
+
+/* Listing header band */
+#listing-header-band {
+  background: linear-gradient(to bottom, #f8f8f8, #eeeeee);
+  border-bottom: 1px solid #ddd;
+  padding: 12px 14px;
+  display: flex; justify-content: space-between; align-items: flex-start;
+}
+.listing-address-main { font-size: 20px; font-weight: bold; color: #003570; }
+.listing-address-sub  { font-size: 13px; color: #666; margin-top: 3px; }
+.listing-price-band   { text-align: right; }
+.listing-price-band .price { font-size: 28px; font-weight: bold; color: #c00; }
+.listing-price-band .price-sub { font-size: 11px; color: #888; }
+.listing-price-band .status { display: inline-block; background: #2e8b57; color: #fff; font-size: 11px; font-weight: bold; padding: 2px 8px; border-radius: 2px; margin-top: 4px; }
+
+/* Social share bar */
+#share-bar { background: #f0f4f8; border-bottom: 1px solid #ddd; padding: 6px 14px; display: flex; align-items: center; gap: 10px; font-size: 11px; color: #666; }
+.share-btn { background: #fff; border: 1px solid #ccc; border-radius: 3px; padding: 3px 10px; font-size: 11px; cursor: pointer; color: #444; }
+.share-btn:hover { background: #e8f0f8; }
+
+/* 3-column layout */
+#three-col { display: flex; }
+#col-left   { width: 178px; flex-shrink: 0; border-right: 1px solid #ddd; background: #fafafa; }
+#col-main   { flex: 1; padding: 0; }
+#col-right  { width: 242px; flex-shrink: 0; border-left: 1px solid #ddd; background: #fafafa; }
+
+/* Left nav column */
+.left-nav-section { border-bottom: 1px solid #ddd; }
+.left-nav-title { background: #003570; color: #fff; font-size: 11px; font-weight: bold; padding: 6px 10px; text-transform: uppercase; letter-spacing: .5px; }
+.left-nav-body  { padding: 8px 10px; }
+.left-nav-body a { display: block; font-size: 12px; color: #005a9c; padding: 3px 0; border-bottom: 1px dotted #e0e0e0; }
+.left-nav-body a:hover { text-decoration: none; color: #c00; }
+.mini-stat { display: flex; justify-content: space-between; font-size: 12px; padding: 3px 0; border-bottom: 1px dotted #e0e0e0; }
+.mini-stat .ms-label { color: #666; }
+.mini-stat .ms-val   { font-weight: bold; color: #003570; }
+
+/* Main column */
+#photo-area { padding: 10px; }
+#main-photo-box { width: 100%; height: 320px; overflow: hidden; background: #eee; position: relative; border: 1px solid #ccc; }
+#main-photo-box img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.photo-nav-bar { display: flex; align-items: center; gap: 6px; padding: 6px 0; overflow-x: auto; }
+.photo-nav-bar::-webkit-scrollbar { height: 4px; }
+.photo-nav-bar img { width: 70px; height: 52px; object-fit: cover; border: 2px solid #ccc; cursor: pointer; flex-shrink: 0; }
+.photo-nav-bar img:hover, .photo-nav-bar img.selected { border-color: #005a9c; }
+.photo-count { font-size: 11px; color: #888; padding: 2px 6px; }
+
+.section-divider { border: none; border-top: 1px solid #ddd; margin: 0; }
+.main-section { padding: 12px 14px; }
+.main-section h2 { font-size: 14px; color: #003570; border-bottom: 2px solid #f0c040; padding-bottom: 5px; margin-bottom: 10px; }
+.prop-description { font-size: 13px; line-height: 1.7; color: #444; }
+
+/* Property data table */
+table.prop-table { width: 100%; border-collapse: collapse; font-size: 12px; }
+table.prop-table th { background: #e8f0f8; color: #003570; font-weight: bold; text-align: left; padding: 5px 8px; border: 1px solid #d0dce8; width: 30%; }
+table.prop-table td { padding: 5px 8px; border: 1px solid #d0dce8; }
+table.prop-table tr:nth-child(even) td { background: #f8fbff; }
+
+/* Map placeholder */
+.map-box { background: linear-gradient(135deg, #c8dcea 25%, #b8ccd8 75%); border: 1px solid #aaa; margin: 0 10px 10px; height: 180px; display: flex; align-items: center; justify-content: center; border-radius: 3px; position: relative; }
+.map-box-label { font-size: 13px; color: #445; font-weight: bold; text-align: center; }
+.map-pin { font-size: 28px; display: block; margin-bottom: 4px; }
+
+/* Right sidebar */
+.right-panel { padding: 10px; border-bottom: 1px solid #ddd; }
+.right-panel-title { font-size: 12px; font-weight: bold; color: #003570; border-bottom: 1px solid #ddd; padding-bottom: 5px; margin-bottom: 8px; text-transform: uppercase; letter-spacing: .4px; }
+.contact-form input, .contact-form textarea { width: 100%; border: 1px solid #ccc; border-radius: 2px; padding: 6px 8px; font-size: 12px; margin-bottom: 6px; font-family: Arial, sans-serif; }
+.contact-form textarea { height: 60px; resize: vertical; }
+.contact-form button { width: 100%; background: #005a9c; color: #fff; font-weight: bold; font-size: 12px; padding: 8px; border: none; border-radius: 2px; cursor: pointer; }
+.contact-form button:hover { background: #003570; }
+
+.agent-panel-box { display: flex; gap: 8px; align-items: flex-start; margin-bottom: 8px; }
+.agent-panel-box .ava { width: 48px; height: 48px; border-radius: 3px; background: #003570; color: #f0c040; display: flex; align-items: center; justify-content: center; font-size: 18px; font-weight: bold; flex-shrink: 0; }
+.agent-panel-box .info .name { font-weight: bold; font-size: 12px; color: #003570; }
+.agent-panel-box .info .title { font-size: 11px; color: #666; }
+.agent-panel-box .info .phone { font-size: 12px; color: #005a9c; font-weight: bold; margin-top: 3px; }
+
+.mortgage-row { display: flex; justify-content: space-between; font-size: 12px; padding: 4px 0; border-bottom: 1px dotted #ddd; }
+.mortgage-row:last-child { border-bottom: none; font-weight: bold; }
+.mortgage-row .ml { color: #666; }
+
+/* Footer */
+#portal-footer { background: #003570; color: #88aacc; font-size: 11px; text-align: center; padding: 14px; border-top: 3px solid #f0c040; }
+#portal-footer a { color: #aaccee; }
+</style>
+</head>
+<body>
+<div id="portal-wrap">
+
+  <!-- HEADER -->
+  <div id="portal-header">
+    <div id="portal-header-inner">
+      <div id="portal-logo-area">
+        <div class="logo-text">NorthEast<span>Homes</span></div>
+        <div class="logo-sub">Massachusetts &bull; New England's #1 Property Portal</div>
+      </div>
+      <div id="portal-search-bar">
+        <input type="text" placeholder="Address, City, ZIP, MLS#...">
+        <select><option>Buy</option><option>Rent</option><option>New Homes</option></select>
+        <button>Find Homes</button>
+      </div>
+      <div id="portal-account">
+        <a href="#">Sign In</a>
+        <a href="#">Save Search</a>
+        <a href="#">My Favorites</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <div id="portal-nav">
+    <ul>
+      <li><a href="/index.html">Home</a></li>
+      <li class="current"><a href="#">Buy</a></li>
+      <li><a href="#">Sell</a></li>
+      <li><a href="#">New Homes</a></li>
+      <li><a href="#">Rentals</a></li>
+      <li><a href="#">Foreclosures</a></li>
+      <li><a href="#">Mortgage Calculator</a></li>
+      <li><a href="#">Neighborhood Guide</a></li>
+    </ul>
+  </div>
+
+  <!-- BREADCRUMB -->
+  <div id="breadcrumb">
+    <a href="/index.html">Home</a> &rsaquo;
+    <a href="#">Massachusetts</a> &rsaquo;
+    <a href="#">Boston</a> &rsaquo;
+    <a href="#">02115</a> &rsaquo;
+    <a href="#">Back Bay</a> &rsaquo;
+    341 Oak Lane
+  </div>
+
+  <!-- LISTING HEADER BAND -->
+  <div id="listing-header-band">
+    <div>
+      <div class="listing-address-main">341 Oak Lane</div>
+      <div class="listing-address-sub">Boston, Massachusetts 02115 &bull; Back Bay Neighborhood</div>
+      <div style="margin-top:6px;font-size:11px;color:#888;">MLS# BOS-08-3412 &bull; Listed by NorthEast Homes &bull; Active 12 days</div>
+    </div>
+    <div class="listing-price-band">
+      <div class="price">$2,100,000</div>
+      <div class="price-sub">$808 per sq ft</div>
+      <div><span class="status">FOR SALE</span></div>
+    </div>
+  </div>
+
+  <!-- SHARE BAR -->
+  <div id="share-bar">
+    Share:
+    <button class="share-btn">📧 Email</button>
+    <button class="share-btn">🔗 Copy Link</button>
+    <button class="share-btn">🖨 Print</button>
+    <span style="margin-left:auto;font-size:11px;">Last updated: Mar 12, 2026 &bull; <strong>142</strong> views</span>
+  </div>
+
+  <!-- 3-COLUMN -->
+  <div id="three-col">
+
+    <!-- LEFT COL -->
+    <div id="col-left">
+      <div class="left-nav-section">
+        <div class="left-nav-title">Quick Stats</div>
+        <div class="left-nav-body">
+          <div class="mini-stat"><span class="ms-label">Beds</span><span class="ms-val">5</span></div>
+          <div class="mini-stat"><span class="ms-label">Baths</span><span class="ms-val">3.5</span></div>
+          <div class="mini-stat"><span class="ms-label">Sq Ft</span><span class="ms-val">2,600</span></div>
+          <div class="mini-stat"><span class="ms-label">Year Built</span><span class="ms-val">1923</span></div>
+          <div class="mini-stat"><span class="ms-label">Lot</span><span class="ms-val">3,200 sf</span></div>
+          <div class="mini-stat"><span class="ms-label">Garage</span><span class="ms-val">1-Car</span></div>
+          <div class="mini-stat"><span class="ms-label">Taxes</span><span class="ms-val">$24,800</span></div>
+          <div class="mini-stat"><span class="ms-label">HOA</span><span class="ms-val">$420/mo</span></div>
+        </div>
+      </div>
+      <div class="left-nav-section">
+        <div class="left-nav-title">Nearby</div>
+        <div class="left-nav-body">
+          <a href="#">Open Houses</a>
+          <a href="#">Schools (8/10)</a>
+          <a href="#">Walk Score: 98</a>
+          <a href="#">Transit Score: 95</a>
+          <a href="#">Bike Score: 82</a>
+          <a href="#">Commute Times</a>
+        </div>
+      </div>
+      <div class="left-nav-section">
+        <div class="left-nav-title">More Actions</div>
+        <div class="left-nav-body">
+          <a href="/index.html">← All Listings</a>
+          <a href="#">Price History</a>
+          <a href="#">Tax Records</a>
+          <a href="#">Similar Homes</a>
+          <a href="#">Neighborhood Data</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- MAIN COL -->
+    <div id="col-main">
+      <div id="photo-area">
+        <div id="main-photo-box">
+          <img id="hero-img" src="" alt="341 Oak Lane main photo">
+        </div>
+        <div class="photo-nav-bar" id="photo-nav"></div>
+        <div class="photo-count" id="photo-count-label"></div>
+      </div>
+
+      <hr class="section-divider">
+      <div class="main-section">
+        <h2>Property Description</h2>
+        <p class="prop-description">
+          Magnificent <strong>Federal Colonial</strong> on a prized Back Bay side street, offering five
+          bedrooms and three and a half bathrooms across a gracious 2,600 square feet. Built in 1923 and
+          thoughtfully restored over the past decade, this home presents original dentil moldings, wide-plank
+          pine floors, and a parlor-level living room with a marble-surround fireplace.<br><br>
+          The chef's kitchen features Thermador appliances, a butler's pantry, and direct access to a private
+          bricked courtyard — a rare Boston luxury. The primary suite occupies the entire top floor, with
+          a marble bath, two walk-in closets, and a private reading nook. Steps from Commonwealth Avenue Mall,
+          the Esplanade, and world-class dining on Newbury Street.
+        </p>
+      </div>
+
+      <hr class="section-divider">
+      <div class="main-section">
+        <h2>Property Details</h2>
+        <table class="prop-table">
+          <tr><th>Property Type</th><td>Federal Colonial Townhouse</td><th>Bedrooms</th><td>5</td></tr>
+          <tr><th>Bathrooms</th><td>3 Full / 1 Half</td><th>Year Built</th><td>1923</td></tr>
+          <tr><th>Living Area</th><td>2,600 sqft</td><th>Lot Size</th><td>3,200 sqft</td></tr>
+          <tr><th>Garage</th><td>1-Car Deeded</td><th>Heating</th><td>Gas Forced Air</td></tr>
+          <tr><th>Cooling</th><td>Central A/C</td><th>Basement</th><td>Full, Finished</td></tr>
+          <tr><th>Annual Taxes</th><td>$24,800</td><th>HOA Fee</th><td>$420/month</td></tr>
+          <tr><th>MLS Number</th><td>BOS-08-3412</td><th>Days on Market</th><td>12</td></tr>
+          <tr><th>Listing Office</th><td colspan="3">NorthEast Homes &bull; (617) 555-0290</td></tr>
+        </table>
+      </div>
+
+      <hr class="section-divider">
+      <div class="main-section">
+        <h2>Map &amp; Location</h2>
+        <div class="map-box">
+          <div class="map-box-label">
+            <span class="map-pin">📍</span>
+            341 Oak Lane, Boston MA 02115<br>
+            <span style="font-size:11px;font-weight:normal;color:#667;">Map view would load here</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT COL -->
+    <div id="col-right">
+
+      <div class="right-panel">
+        <div class="right-panel-title">Contact Agent</div>
+        <div class="agent-panel-box">
+          <div class="ava">R</div>
+          <div class="info">
+            <div class="name">Rebecca Shaw</div>
+            <div class="title">Senior Listing Agent</div>
+            <div class="title">Lic# MA-093847</div>
+            <div class="phone">(617) 555-0290</div>
+          </div>
+        </div>
+        <div class="contact-form">
+          <input type="text" placeholder="Your Name">
+          <input type="email" placeholder="Email Address">
+          <input type="tel" placeholder="Phone Number">
+          <textarea placeholder="I'm interested in 341 Oak Lane, Boston..."></textarea>
+          <button>Send Message</button>
+        </div>
+      </div>
+
+      <div class="right-panel">
+        <div class="right-panel-title">Mortgage Estimate</div>
+        <div class="mortgage-row"><span class="ml">List Price</span><span>$2,100,000</span></div>
+        <div class="mortgage-row"><span class="ml">Down (20%)</span><span>$420,000</span></div>
+        <div class="mortgage-row"><span class="ml">Loan Amount</span><span>$1,680,000</span></div>
+        <div class="mortgage-row"><span class="ml">Rate (est.)</span><span>7.1% APR</span></div>
+        <div class="mortgage-row"><span class="ml">Term</span><span>30 yr fixed</span></div>
+        <div class="mortgage-row"><span class="ml">Mo. Payment</span><span>~$11,300</span></div>
+      </div>
+
+      <div class="right-panel">
+        <div class="right-panel-title">Similar Homes</div>
+        <div style="font-size:12px;color:#888;padding:4px 0;border-bottom:1px dotted #ddd;">329 Marlborough St — $1,950,000</div>
+        <div style="font-size:12px;color:#888;padding:4px 0;border-bottom:1px dotted #ddd;">58 Commonwealth Ave — $2,400,000</div>
+        <div style="font-size:12px;color:#888;padding:4px 0;">14 Beacon Hill Rd — $1,780,000</div>
+      </div>
+
+    </div>
+
+  </div><!-- /three-col -->
+
+  <!-- FOOTER -->
+  <div id="portal-footer">
+    &copy; 2008 NorthEast Homes, Inc. All Rights Reserved.
+    Equal Housing Opportunity. MLS data deemed reliable but not guaranteed.<br>
+    <a href="/index.html">Home</a> &bull;
+    <a href="#">Privacy</a> &bull;
+    <a href="#">Terms</a> &bull;
+    <a href="#">DMCA</a> &bull;
+    <a href="#">Sitemap</a>
+  </div>
+
+</div><!-- /portal-wrap -->
+
+<script>
+const IMAGES = __IMAGES_JSON__;
+
+// Hero
+const heroImg = document.getElementById('hero-img');
+if (IMAGES[0]) heroImg.src = IMAGES[0];
+
+// Photo nav strip
+const nav = document.getElementById('photo-nav');
+const thumbs = IMAGES.slice(1);
+document.getElementById('photo-count-label').textContent = (thumbs.length + 1) + ' photos';
+
+thumbs.forEach((src, i) => {
+  const img = document.createElement('img');
+  img.src = src;
+  img.alt = 'Photo ' + (i + 2);
+  img.onclick = function() {
+    heroImg.src = src;
+    document.querySelectorAll('.photo-nav-bar img').forEach(x => x.classList.remove('selected'));
+    this.classList.add('selected');
+  };
+  nav.appendChild(img);
+});
+</script>
+</body>
+</html>

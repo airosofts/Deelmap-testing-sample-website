@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>88 Industrial Avenue, Chicago IL — Editorial by LOFT</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,700;1,400&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+/* ── 2023 Bold Editorial — white, big serif, horizontal stat strip ── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --black: #0d0d0d;
+  --white: #fafafa;
+  --red:   #e5251e;
+  --gray:  #6b6b6b;
+  --light: #f2f2f0;
+  --border:#d4d4d0;
+}
+html { scroll-behavior: smooth; }
+body { background: var(--white); color: var(--black); font-family: 'DM Sans', system-ui, sans-serif; }
+
+/* ── NAV ── */
+nav {
+  position: sticky; top: 0; z-index: 100;
+  border-bottom: 2px solid var(--black);
+  background: var(--white);
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 56px; height: 56px;
+}
+.nav-brand { font-family: 'Libre Baskerville', Georgia, serif; font-size: 20px; font-weight: 700; letter-spacing: -0.5px; }
+.nav-brand em { color: var(--red); font-style: italic; }
+.nav-items { display: flex; gap: 28px; }
+.nav-items a { font-size: 13px; font-weight: 500; color: var(--gray); text-decoration: none; text-transform: uppercase; letter-spacing: .8px; }
+.nav-items a:hover { color: var(--black); }
+.nav-cta { background: var(--black); color: var(--white); font-size: 12px; font-weight: 700; padding: 9px 22px; text-transform: uppercase; letter-spacing: .8px; cursor: pointer; border: 2px solid var(--black); transition: all .2s; }
+.nav-cta:hover { background: var(--white); color: var(--black); }
+
+/* ── EDITORIAL HERO — split ── */
+.hero-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 88vh;
+  border-bottom: 2px solid var(--black);
+}
+.hero-left {
+  padding: 64px 56px;
+  display: flex; flex-direction: column; justify-content: space-between;
+  border-right: 2px solid var(--black);
+}
+.hero-right { overflow: hidden; position: relative; }
+.hero-right img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+.issue-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.2px; color: var(--red); margin-bottom: 20px; display: flex; align-items: center; gap: 10px; }
+.issue-label::after { content: ''; flex: 1; height: 1px; background: var(--red); }
+
+.hero-headline {
+  font-family: 'Libre Baskerville', serif;
+  font-size: clamp(48px, 5.5vw, 82px);
+  line-height: 1.0;
+  font-weight: 700;
+  letter-spacing: -2px;
+  margin-bottom: 28px;
+}
+.hero-headline em { font-style: italic; color: var(--red); }
+
+.hero-address-block { border-top: 2px solid var(--black); padding-top: 20px; }
+.hero-address-label { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.2px; color: var(--gray); margin-bottom: 6px; }
+.hero-address-text { font-size: 18px; font-weight: 500; }
+.hero-price { font-family: 'Libre Baskerville', serif; font-size: 36px; font-weight: 700; color: var(--red); margin-top: 6px; }
+
+/* ── STAT STRIP ── */
+.stat-strip {
+  display: flex; border-bottom: 2px solid var(--black);
+  overflow-x: auto;
+}
+.stat-strip-item {
+  flex: 1; min-width: 140px;
+  padding: 24px 28px;
+  border-right: 2px solid var(--black);
+}
+.stat-strip-item:last-child { border-right: none; }
+.ss-val   { font-family: 'Libre Baskerville', serif; font-size: 32px; font-weight: 700; line-height: 1; }
+.ss-label { font-size: 11px; font-weight: 500; text-transform: uppercase; letter-spacing: .9px; color: var(--gray); margin-top: 6px; }
+
+/* ── BODY EDITORIAL ── */
+.editorial-body {
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: 0;
+  border-bottom: 2px solid var(--black);
+}
+.ed-main { padding: 64px 56px; border-right: 2px solid var(--black); }
+.ed-sidebar { padding: 40px 36px; }
+
+.section-label {
+  font-size: 10px; font-weight: 700; text-transform: uppercase;
+  letter-spacing: 1.5px; color: var(--red); margin-bottom: 18px;
+}
+.ed-headline { font-family: 'Libre Baskerville', serif; font-size: 28px; font-weight: 700; line-height: 1.2; margin-bottom: 22px; letter-spacing: -.5px; }
+.ed-text { font-size: 16px; line-height: 1.85; color: #2a2a2a; }
+.ed-text p + p { margin-top: 20px; }
+.pull-quote {
+  font-family: 'Libre Baskerville', serif; font-style: italic;
+  font-size: 24px; line-height: 1.4; color: var(--black);
+  border-left: 4px solid var(--red); padding-left: 24px;
+  margin: 36px 0;
+}
+
+/* Sidebar details */
+.detail-block { border-bottom: 1px solid var(--border); padding: 14px 0; }
+.detail-block:last-child { border-bottom: none; }
+.db-label { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: .9px; color: var(--gray); margin-bottom: 5px; }
+.db-val   { font-size: 16px; font-weight: 700; }
+.db-sub   { font-size: 12px; color: var(--gray); margin-top: 2px; }
+
+.cta-block { margin-top: 28px; }
+.cta-btn {
+  display: block; width: 100%; padding: 15px;
+  text-align: center; font-size: 14px; font-weight: 700;
+  text-transform: uppercase; letter-spacing: .8px;
+  cursor: pointer; border: 2px solid var(--black); margin-bottom: 10px;
+  background: transparent; color: var(--black); font-family: 'DM Sans', sans-serif;
+  transition: all .2s; text-decoration: none;
+}
+.cta-btn.filled { background: var(--black); color: var(--white); }
+.cta-btn.filled:hover { background: var(--red); border-color: var(--red); }
+.cta-btn:hover { background: var(--light); }
+
+/* ── PHOTO GRID ── */
+.photo-section { padding: 64px 56px; border-bottom: 2px solid var(--black); }
+.photo-section-header { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 28px; border-bottom: 1px solid var(--border); padding-bottom: 14px; }
+.ps-title { font-family: 'Libre Baskerville', serif; font-size: 32px; font-weight: 700; }
+.ps-count { font-size: 13px; color: var(--gray); }
+.editorial-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3px; }
+.eg-item { overflow: hidden; position: relative; aspect-ratio: 4/3; }
+.eg-item.wide { grid-column: span 2; aspect-ratio: auto; height: 320px; }
+.eg-item img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s; }
+.eg-item:hover img { transform: scale(1.04); }
+
+/* ── FOOTER ── */
+footer {
+  background: var(--black); color: var(--white);
+  padding: 32px 56px;
+  display: flex; justify-content: space-between; align-items: center;
+}
+.foot-brand { font-family: 'Libre Baskerville', serif; font-size: 18px; font-weight: 700; }
+.foot-brand em { color: var(--red); font-style: italic; }
+footer p { font-size: 12px; color: #888; }
+footer a { color: #aaa; text-decoration: none; }
+footer a:hover { color: var(--white); }
+
+/* back link */
+.back-link { display: inline-flex; align-items: center; gap: 6px; color: var(--gray); text-decoration: none; font-size: 13px; font-weight: 500; text-transform: uppercase; letter-spacing: .6px; padding: 12px 56px; border-bottom: 1px solid var(--border); display: block; }
+.back-link:hover { color: var(--black); }
+
+@media(max-width:900px){
+  .hero-split { grid-template-columns:1fr; min-height:auto; }
+  .hero-right { height:60vw; }
+  .hero-left { padding:40px 24px; }
+  .editorial-body { grid-template-columns:1fr; }
+  .ed-main { padding:40px 24px; border-right:none; border-bottom:2px solid var(--black); }
+  .ed-sidebar { padding:32px 24px; }
+  .photo-section { padding:40px 24px; }
+  nav, footer { padding-left:24px; padding-right:24px; }
+  .nav-items { display:none; }
+  footer { flex-direction:column; gap:12px; text-align:center; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-brand">LOFT <em>Chicago</em></div>
+  <div class="nav-items">
+    <a href="/index.html">Marketplace</a>
+    <a href="#">Properties</a>
+    <a href="#">Journal</a>
+    <a href="#">Contact</a>
+  </div>
+  <button class="nav-cta">Inquire Now</button>
+</nav>
+
+<a href="/index.html" class="back-link">← Back to Marketplace</a>
+
+<!-- HERO SPLIT -->
+<section class="hero-split">
+  <div class="hero-left">
+    <div>
+      <div class="issue-label">Featured Property · Chicago IL</div>
+      <h1 class="hero-headline">Raw Space,<br><em>Refined</em><br>Living.</h1>
+    </div>
+    <div class="hero-address-block">
+      <div class="hero-address-label">Property Address</div>
+      <div class="hero-address-text">88 Industrial Avenue, Unit 4B</div>
+      <div class="hero-address-text" style="color:var(--gray);font-size:14px;">West Loop, Chicago, IL 60607</div>
+      <div class="hero-price">$485,000</div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <img id="hero-img" src="" alt="88 Industrial Avenue hero">
+  </div>
+</section>
+
+<!-- STAT STRIP -->
+<div class="stat-strip">
+  <div class="stat-strip-item"><div class="ss-val">2</div><div class="ss-label">Bedrooms</div></div>
+  <div class="stat-strip-item"><div class="ss-val">2</div><div class="ss-label">Bathrooms</div></div>
+  <div class="stat-strip-item"><div class="ss-val">1,840</div><div class="ss-label">Square Feet</div></div>
+  <div class="stat-strip-item"><div class="ss-val">2012</div><div class="ss-label">Year Converted</div></div>
+  <div class="stat-strip-item"><div class="ss-val">1</div><div class="ss-label">Garage Spaces</div></div>
+  <div class="stat-strip-item"><div class="ss-val">$263</div><div class="ss-label">Per Sq Ft</div></div>
+</div>
+
+<!-- EDITORIAL BODY -->
+<div class="editorial-body">
+  <div class="ed-main">
+    <div class="section-label">About the Property</div>
+    <h2 class="ed-headline">A former metalworks factory, reborn as a West Loop icon.</h2>
+    <div class="ed-text">
+      <p>
+        Unit 4B at 88 Industrial Avenue is a <strong>full-floor loft conversion</strong> occupying the entire
+        fourth floor of a 1920s steel-frame metalworks building. The building was converted to residential
+        use in 2012, and this unit underwent a bespoke renovation in 2023 — preserving every structural
+        steel beam, brick wall, and original factory window while integrating a thoroughly modern interior.
+      </p>
+      <blockquote class="pull-quote">
+        "Fourteen-foot ceilings, exposed brick, and floor-to-ceiling factory windows — this is what Chicago industrial style looks like at its absolute best."
+      </blockquote>
+      <p>
+        The open-plan living and dining area spans the full building width, with south-facing floor-to-ceiling
+        windows that frame the Chicago skyline. The kitchen is a Poliform custom fit-out — integrated
+        Miele appliances, a 14-foot Calacatta marble island, and a wine wall for 180 bottles.
+        The primary bedroom is screened by a custom steel-and-glass partition wall — an architectural
+        gesture that respects the factory aesthetic while creating intimate privacy.
+      </p>
+    </div>
+  </div>
+
+  <div class="ed-sidebar">
+    <div class="detail-block">
+      <div class="db-label">List Price</div>
+      <div class="db-val">$485,000</div>
+      <div class="db-sub">$263 per sq ft</div>
+    </div>
+    <div class="detail-block">
+      <div class="db-label">Property Type</div>
+      <div class="db-val">Industrial Loft</div>
+      <div class="db-sub">Full-floor conversion</div>
+    </div>
+    <div class="detail-block">
+      <div class="db-label">Beds / Baths</div>
+      <div class="db-val">2 Bed / 2 Bath</div>
+    </div>
+    <div class="detail-block">
+      <div class="db-label">Square Footage</div>
+      <div class="db-val">1,840 sqft</div>
+    </div>
+    <div class="detail-block">
+      <div class="db-label">Building Year</div>
+      <div class="db-val">1923 / Conv. 2012</div>
+    </div>
+    <div class="detail-block">
+      <div class="db-label">HOA Fee</div>
+      <div class="db-val">$620/month</div>
+      <div class="db-sub">Includes water, trash, concierge</div>
+    </div>
+    <div class="detail-block">
+      <div class="db-label">Annual Taxes</div>
+      <div class="db-val">$8,400</div>
+    </div>
+    <div class="detail-block">
+      <div class="db-label">Listing Agent</div>
+      <div class="db-val">Jordan Wells</div>
+      <div class="db-sub">LOFT Chicago · (312) 555-0177</div>
+    </div>
+    <div class="cta-block">
+      <a href="mailto:jwells@loftchicago.com" class="cta-btn filled">Request a Viewing</a>
+      <a href="tel:+13125550177" class="cta-btn">Call (312) 555-0177</a>
+    </div>
+  </div>
+</div>
+
+<!-- PHOTO SECTION -->
+<div class="photo-section">
+  <div class="photo-section-header">
+    <div class="ps-title">Property Photography</div>
+    <div class="ps-count" id="ps-count"></div>
+  </div>
+  <div class="editorial-grid" id="editorial-grid"></div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-brand">LOFT <em>Chicago</em></div>
+  <p>&copy; 2023 LOFT Chicago Real Estate. All rights reserved. &nbsp;|&nbsp; <a href="/index.html">Marketplace</a></p>
+</footer>
+
+<script>
+const IMAGES = __IMAGES_JSON__;
+
+// Hero
+if (IMAGES[0]) document.getElementById('hero-img').src = IMAGES[0];
+
+// Editorial grid — first item wide, rest square
+const grid = document.getElementById('editorial-grid');
+const gridImgs = IMAGES.slice(1);
+document.getElementById('ps-count').textContent = gridImgs.length + ' photographs';
+
+gridImgs.forEach((src, i) => {
+  const div = document.createElement('div');
+  div.className = 'eg-item' + (i === 0 ? ' wide' : '');
+  const img = document.createElement('img');
+  img.src = src;
+  img.alt = 'Interior ' + (i + 2);
+  img.loading = 'lazy';
+  div.appendChild(img);
+  grid.appendChild(div);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>14 Oak Park Avenue, Chicago IL 60302 | Tudor Revival | Midwest Heritage Homes</title>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+/* ── 2015 Full-Screen Hero + Parallax Sections ── */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+:root{--brown:#3d1e0a;--tan:#c9a96e;--cream:#faf6ef;--off:#f2ede4;--border:#ddd3c3;--text:#1a0e04;--muted:#7a6550;}
+html{scroll-behavior:smooth;}
+body{background:var(--cream);color:var(--text);font-family:'Source Sans 3',sans-serif;}
+
+/* NAV — transparent over hero */
+nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:center;justify-content:space-between;padding:0 60px;height:64px;transition:background .3s;background:transparent;}
+nav.scrolled{background:rgba(61,30,10,.95);backdrop-filter:blur(8px);}
+.nl{font-family:'EB Garamond',serif;font-size:20px;color:#fff;letter-spacing:.5px;}
+.nr a{color:rgba(255,255,255,.75);font-size:13px;font-weight:600;text-decoration:none;margin-left:24px;}
+.nr a:hover{color:#fff;}
+.nr-cta{background:var(--tan);color:var(--brown);font-size:12px;font-weight:700;padding:8px 20px;border-radius:3px;margin-left:24px;text-decoration:none;}
+.nr-cta:hover{background:#e0bc7e;}
+
+/* HERO — full viewport */
+.hero{height:100vh;position:relative;overflow:hidden;display:flex;align-items:flex-end;}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.06);transition:transform 8s ease;}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(30,14,4,.88) 0%,rgba(0,0,0,.2) 55%,transparent 100%);}
+.hero-content{position:relative;z-index:2;padding:0 60px 72px;width:100%;}
+.hc-eyebrow{font-size:11px;letter-spacing:4px;text-transform:uppercase;color:var(--tan);margin-bottom:20px;}
+.hc-title{font-family:'EB Garamond',serif;font-size:clamp(40px,6vw,80px);font-weight:600;color:#fff;line-height:1.0;margin-bottom:12px;}
+.hc-sub{color:rgba(255,255,255,.65);font-size:15px;letter-spacing:.5px;}
+.hc-price{font-size:32px;font-weight:700;color:var(--tan);margin-top:12px;}
+.scroll-hint{position:absolute;bottom:36px;right:60px;z-index:2;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:rgba(255,255,255,.5);writing-mode:vertical-rl;}
+
+/* SECTIONS */
+section{padding:80px 60px;}
+section:nth-child(even){background:var(--off);}
+
+.section-label{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--tan);margin-bottom:12px;}
+.section-title{font-family:'EB Garamond',serif;font-size:36px;font-weight:600;line-height:1.15;margin-bottom:28px;color:var(--brown);}
+.section-content{max-width:1200px;margin:0 auto;}
+
+/* STATS SECTION */
+.stats-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:0;border:1px solid var(--border);}
+.stat-box{padding:24px 20px;text-align:center;border-right:1px solid var(--border);}
+.stat-box:last-child{border-right:none;}
+.sb-n{font-family:'EB Garamond',serif;font-size:36px;color:var(--brown);}
+.sb-l{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-top:4px;}
+
+/* STORY SECTION — image + text side by side */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;}
+.story-img{overflow:hidden;border-radius:4px;aspect-ratio:4/3;}
+.story-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s;}
+.story-img:hover img{transform:scale(1.04);}
+.story-text{}
+.story-text p{font-size:16px;line-height:1.9;color:#3a2a1a;margin-bottom:18px;}
+
+/* PHOTO GRID SECTION */
+.photo-section .section-content{display:flex;flex-direction:column;gap:0;}
+.photo-row{display:flex;gap:6px;margin-bottom:6px;}
+.photo-row .ph{overflow:hidden;flex:1;}
+.photo-row .ph.wide{flex:2;}
+.photo-row .ph img{width:100%;height:220px;object-fit:cover;display:block;transition:transform .5s;}
+.photo-row .ph:hover img{transform:scale(1.04);}
+
+/* DETAILS SECTION */
+.details-2col{display:grid;grid-template-columns:1fr 1fr;gap:60px;}
+.detail-group h3{font-family:'EB Garamond',serif;font-size:22px;color:var(--brown);border-bottom:2px solid var(--tan);padding-bottom:8px;margin-bottom:16px;}
+.dr{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--border);font-size:14px;}
+.dr:last-child{border-bottom:none;}
+.dr .k{color:var(--muted);}
+.dr .v{font-weight:600;}
+.feature-item{padding:6px 0;border-bottom:1px solid var(--border);font-size:14px;}
+.feature-item::before{content:'✦ ';color:var(--tan);}
+
+/* CONTACT SECTION */
+.contact-band{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;}
+.agent-block{}
+.agent-eyebrow{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--tan);margin-bottom:10px;}
+.agent-name{font-family:'EB Garamond',serif;font-size:32px;color:var(--brown);margin-bottom:4px;}
+.agent-sub{font-size:14px;color:var(--muted);margin-bottom:20px;}
+.agent-phone{font-size:20px;font-weight:700;color:var(--brown);margin-bottom:20px;}
+.contact-btns{display:flex;gap:12px;}
+.cb{padding:13px 28px;font-size:13px;font-weight:700;cursor:pointer;text-decoration:none;font-family:inherit;transition:all .2s;letter-spacing:.5px;}
+.cb.filled{background:var(--brown);color:#fff;border:2px solid var(--brown);}
+.cb.filled:hover{background:#5a2e0f;}
+.cb.outline{background:transparent;color:var(--brown);border:2px solid var(--brown);}
+.cb.outline:hover{background:var(--brown);color:#fff;}
+.back-link{display:inline-flex;align-items:center;gap:6px;color:var(--muted);text-decoration:none;font-size:13px;padding:20px 60px 0;display:block;}
+
+footer{background:var(--brown);color:rgba(255,255,255,.5);font-size:12px;text-align:center;padding:24px 60px;display:flex;justify-content:space-between;}
+footer a{color:var(--tan);}
+</style>
+</head>
+<body>
+
+<nav id="main-nav">
+  <div class="nl">Midwest Heritage Homes</div>
+  <div class="nr">
+    <a href="/index.html">Marketplace</a>
+    <a href="#">Properties</a>
+    <a href="#">Sell</a>
+    <a href="/index.html" class="nr-cta">← All Listings</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <img id="hero-img" class="hero-bg" src="" alt="14 Oak Park Avenue hero">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hc-eyebrow">Featured Property · Chicago, Illinois</div>
+    <h1 class="hc-title">14 Oak Park Avenue</h1>
+    <div class="hc-sub">Oak Park, Chicago IL 60302 · Tudor Revival</div>
+    <div class="hc-price">$1,190,000</div>
+  </div>
+  <div class="scroll-hint">Scroll to explore</div>
+</div>
+
+<!-- STATS -->
+<section style="padding:0;background:var(--brown);">
+  <div class="stats-grid">
+    <div class="stat-box"><div class="sb-n" style="color:var(--tan);">4</div><div class="sb-l" style="color:rgba(255,255,255,.5);">Bedrooms</div></div>
+    <div class="stat-box"><div class="sb-n" style="color:var(--tan);">3</div><div class="sb-l" style="color:rgba(255,255,255,.5);">Bathrooms</div></div>
+    <div class="stat-box"><div class="sb-n" style="color:var(--tan);">2,880</div><div class="sb-l" style="color:rgba(255,255,255,.5);">Sq Ft</div></div>
+    <div class="stat-box"><div class="sb-n" style="color:var(--tan);">1928</div><div class="sb-l" style="color:rgba(255,255,255,.5);">Built</div></div>
+    <div class="stat-box"><div class="sb-n" style="color:var(--tan);">7,200</div><div class="sb-l" style="color:rgba(255,255,255,.5);">Lot (sf)</div></div>
+    <div class="stat-box"><div class="sb-n" style="color:var(--tan);">2-Car</div><div class="sb-l" style="color:rgba(255,255,255,.5);">Garage</div></div>
+  </div>
+</section>
+
+<!-- STORY -->
+<section>
+  <div class="section-content">
+    <div class="story-grid">
+      <div class="story-img"><img id="img2" src="" alt="Living room"></div>
+      <div class="story-text">
+        <div class="section-label">About the Property</div>
+        <h2 class="section-title">An Authentic 1928 Tudor, Masterfully Restored.</h2>
+        <p>Presented for the first time in 22 years, this landmark 1928 English Tudor Revival in Oak Park's most coveted street retains all of its original architectural drama — half-timbered gables, leaded casement windows, a dramatic limestone entry arch, and period plasterwork ceilings — while integrating a comprehensive, code-compliant renovation that touches every mechanical system and the kitchen and baths.</p>
+        <p>The result is a home of genuine character that functions as a thoroughly modern residence. The primary suite occupies the entire third floor with a newly created spa bath. The private garden features a mature Japanese maple grove, a blue-stone terrace, and a fully restored two-car carriage house.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PHOTOS -->
+<section class="photo-section">
+  <div class="section-content">
+    <div class="section-label">Gallery</div>
+    <h2 class="section-title">Property Photography</h2>
+    <div id="photo-rows"></div>
+  </div>
+</section>
+
+<!-- DETAILS -->
+<section>
+  <div class="section-content">
+    <div class="section-label">Specifications</div>
+    <h2 class="section-title">Property Details</h2>
+    <div class="details-2col">
+      <div class="detail-group">
+        <h3>Vital Statistics</h3>
+        <div class="dr"><span class="k">Property Type</span><span class="v">Tudor Revival</span></div>
+        <div class="dr"><span class="k">Address</span><span class="v">14 Oak Park Ave</span></div>
+        <div class="dr"><span class="k">Neighborhood</span><span class="v">Oak Park, Chicago</span></div>
+        <div class="dr"><span class="k">Bedrooms</span><span class="v">4</span></div>
+        <div class="dr"><span class="k">Bathrooms</span><span class="v">3 Full</span></div>
+        <div class="dr"><span class="k">Living Area</span><span class="v">2,880 sqft</span></div>
+        <div class="dr"><span class="k">Lot Size</span><span class="v">7,200 sqft</span></div>
+        <div class="dr"><span class="k">Year Built</span><span class="v">1928</span></div>
+        <div class="dr"><span class="k">Garage</span><span class="v">2-Car Carriage House</span></div>
+        <div class="dr"><span class="k">Annual Taxes</span><span class="v">$18,600</span></div>
+        <div class="dr"><span class="k">MLS #</span><span class="v">CHI-2015-1428</span></div>
+      </div>
+      <div class="detail-group">
+        <h3>Features</h3>
+        <div class="feature-item">Original half-timbered gables</div>
+        <div class="feature-item">Leaded casement windows throughout</div>
+        <div class="feature-item">Period plasterwork ceilings</div>
+        <div class="feature-item">Limestone entry arch</div>
+        <div class="feature-item">Restored carriage house / 2-car garage</div>
+        <div class="feature-item">Japanese maple garden</div>
+        <div class="feature-item">Bluestone terrace</div>
+        <div class="feature-item">Updated kitchen and all baths</div>
+        <div class="feature-item">New mechanical systems throughout</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section style="background:var(--off);">
+  <div class="section-content">
+    <div class="contact-band">
+      <div class="agent-block">
+        <div class="agent-eyebrow">Listing Agent</div>
+        <div class="agent-name">Elaine Kowalski</div>
+        <div class="agent-sub">Midwest Heritage Homes · Lic# IL-081293</div>
+        <div class="agent-phone">(312) 555-0741</div>
+        <div class="contact-btns">
+          <a href="mailto:ekowalski@mhh.com" class="cb filled">Request Showing</a>
+          <a href="tel:+13125550741" class="cb outline">Call Agent</a>
+        </div>
+      </div>
+      <div>
+        <div class="section-label">Mortgage Estimate</div>
+        <div class="dr"><span class="k">List Price</span><span class="v">$1,190,000</span></div>
+        <div class="dr"><span class="k">Down (20%)</span><span class="v">$238,000</span></div>
+        <div class="dr"><span class="k">Loan Amount</span><span class="v">$952,000</span></div>
+        <div class="dr"><span class="k">Rate (est.)</span><span class="v">7.15% APR</span></div>
+        <div class="dr"><span class="k">Monthly</span><span class="v">~$6,430</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span>Midwest Heritage Homes &copy; 2015</span>
+  <a href="/index.html">Marketplace</a>
+</footer>
+
+<script>
+const IMAGES = __IMAGES_JSON__;
+if(IMAGES[0]) document.getElementById('hero-img').src = IMAGES[0];
+if(IMAGES[1]) document.getElementById('img2').src = IMAGES[1];
+
+// Photo rows
+const photoRows = document.getElementById('photo-rows');
+const photos = IMAGES.slice(2);
+for(let i=0; i<photos.length; i+=3){
+  const row = document.createElement('div');
+  row.className = 'photo-row';
+  const slice = photos.slice(i, i+3);
+  slice.forEach((src, j)=>{
+    const div = document.createElement('div');
+    div.className = 'ph' + (j===0 && i===0 ? ' wide' : '');
+    const img = document.createElement('img');
+    img.src=src; img.alt='Photo'; img.loading='lazy';
+    div.appendChild(img); row.appendChild(div);
+  });
+  photoRows.appendChild(row);
+}
+
+// Nav scroll effect
+window.addEventListener('scroll',()=>{
+  document.getElementById('main-nav').classList.toggle('scrolled', window.scrollY > 80);
+});
+</script>
+</body>
+</html>

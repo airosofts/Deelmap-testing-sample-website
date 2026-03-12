@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>128 Market St, Philadelphia — The Philadelphia Property Register</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;1,8..60,400&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+/* ═══════════════════════════════════════════════
+   The Philadelphia Property Register
+   2007 — Newspaper / editorial print style
+   Multi-column, broadsheet aesthetic
+═══════════════════════════════════════════════ */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --ink:     #1a1208;
+  --mid:     #4a3f2f;
+  --rule:    #b8a890;
+  --paper:   #faf7f0;
+  --cream:   #f2edde;
+  --accent:  #8b2020;
+}
+html { background: #ccc; }
+body {
+  font-family: 'Source Serif 4', Georgia, serif;
+  background: var(--paper);
+  color: var(--ink);
+  max-width: 980px;
+  margin: 20px auto;
+  box-shadow: 0 0 20px rgba(0,0,0,.35);
+}
+
+/* ── Masthead ── */
+.masthead {
+  text-align: center;
+  padding: 18px 24px 14px;
+  border-bottom: 3px double var(--ink);
+}
+.masthead-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 11px;
+  color: var(--mid);
+  margin-bottom: 10px;
+  letter-spacing: .5px;
+}
+.masthead h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 52px;
+  font-weight: 900;
+  letter-spacing: -1px;
+  line-height: 1;
+  color: var(--ink);
+}
+.masthead h1 em {
+  font-weight: 400;
+  font-style: italic;
+  color: var(--accent);
+}
+.masthead-rule {
+  border: none;
+  border-top: 1px solid var(--ink);
+  margin: 8px 0 6px;
+}
+.masthead-tagline {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 11px;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--mid);
+}
+
+/* ── Section rule ── */
+.section-flag {
+  background: var(--ink);
+  color: var(--paper);
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 4px 16px;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* ── HEADLINE ROW ── */
+.headline-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  border-bottom: 1px solid var(--rule);
+}
+.headline-main {
+  padding: 20px 20px 20px 24px;
+  border-right: 1px solid var(--rule);
+}
+.kicker {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+.headline-main h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 38px;
+  font-weight: 900;
+  line-height: 1.05;
+  letter-spacing: -.5px;
+  margin-bottom: 12px;
+}
+.deck {
+  font-size: 16px;
+  font-style: italic;
+  color: var(--mid);
+  line-height: 1.5;
+  border-top: 1px solid var(--rule);
+  padding-top: 10px;
+}
+.price-display {
+  padding: 20px 20px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  background: var(--cream);
+}
+.price-label {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--mid);
+  margin-bottom: 6px;
+}
+.price-figure {
+  font-family: 'Playfair Display', serif;
+  font-size: 40px;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1;
+}
+.price-sub {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 12px;
+  color: var(--mid);
+  margin-top: 6px;
+}
+.address-line {
+  margin-top: 16px;
+  font-size: 13px;
+  font-weight: 600;
+  font-family: 'Source Sans 3', sans-serif;
+  padding-top: 12px;
+  border-top: 1px solid var(--rule);
+}
+
+/* ── Three-column body ── */
+.three-col-body {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  border-bottom: 2px solid var(--ink);
+}
+.col {
+  padding: 20px 16px;
+  border-right: 1px solid var(--rule);
+}
+.col:last-child { border-right: none; }
+.col-headline {
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.2;
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 10px;
+  margin-bottom: 12px;
+}
+.col p {
+  font-size: 14px;
+  line-height: 1.75;
+  text-align: justify;
+  margin-bottom: 10px;
+}
+.col p:first-of-type::first-letter {
+  font-family: 'Playfair Display', serif;
+  font-size: 48px;
+  font-weight: 900;
+  float: left;
+  line-height: .85;
+  margin-right: 5px;
+  color: var(--accent);
+}
+
+/* ── Photo spread ── */
+.photo-spread {
+  border-bottom: 2px solid var(--ink);
+}
+.photo-main {
+  position: relative;
+  height: 380px;
+  overflow: hidden;
+  border-bottom: 1px solid var(--rule);
+}
+.photo-main img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.photo-caption {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  background: rgba(26,18,8,.75);
+  color: #ece5d0;
+  font-size: 11px;
+  font-style: italic;
+  padding: 6px 12px;
+}
+.photo-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+}
+.photo-strip-item {
+  height: 130px;
+  overflow: hidden;
+  border-right: 1px solid var(--rule);
+  position: relative;
+}
+.photo-strip-item:last-child { border-right: none; }
+.photo-strip-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ── Data table ── */
+.data-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-bottom: 2px solid var(--ink);
+}
+.data-left {
+  padding: 20px 24px;
+  border-right: 1px solid var(--rule);
+}
+.data-right {
+  padding: 20px 24px;
+}
+.data-section h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  font-weight: 700;
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 8px;
+  margin-bottom: 14px;
+}
+table.property-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+table.property-table tr {
+  border-bottom: 1px solid #e4ddd0;
+}
+table.property-table td {
+  padding: 7px 4px;
+  vertical-align: top;
+}
+table.property-table td:first-child {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: .8px;
+  color: var(--mid);
+  width: 40%;
+  font-weight: 600;
+  padding-top: 9px;
+}
+table.property-table td:last-child {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+/* ── Agent ── */
+.agent-section {
+  padding: 16px 24px;
+  background: var(--cream);
+  border-bottom: 2px solid var(--ink);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.agent-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  font-weight: 700;
+}
+.agent-detail {
+  font-size: 12px;
+  color: var(--mid);
+  margin-top: 3px;
+}
+.btn-contact {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  background: var(--accent);
+  color: var(--paper);
+  border: none;
+  padding: 10px 24px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+.btn-secondary {
+  background: transparent;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  margin-left: 8px;
+}
+
+/* ── Additional photos ── */
+.more-photos {
+  padding: 20px 24px;
+  border-bottom: 2px solid var(--ink);
+}
+.more-photos h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 14px;
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 8px;
+}
+.photo-grid-cols {
+  column-count: 3;
+  column-gap: 4px;
+}
+.photo-grid-item {
+  break-inside: avoid;
+  margin-bottom: 4px;
+  line-height: 0;
+}
+.photo-grid-item img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+/* ── Footer ── */
+.foot {
+  background: var(--ink);
+  color: #b0a090;
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 11px;
+  padding: 14px 24px;
+  display: flex;
+  justify-content: space-between;
+}
+.foot a { color: #d4c8b0; text-decoration: none; }
+</style>
+</head>
+<body>
+
+<!-- MASTHEAD -->
+<div class="masthead">
+  <div class="masthead-top">
+    <span>RESIDENTIAL PROPERTY</span>
+    <span>Philadelphia, Pennsylvania</span>
+    <span>MLS #PHL-2007-4412</span>
+  </div>
+  <h1>The Philadelphia <em>Property</em> Register</h1>
+  <hr class="masthead-rule">
+  <div class="masthead-tagline">Serving Greater Philadelphia Since 1962 &bull; Residential &bull; Commercial &bull; Investment</div>
+</div>
+
+<div class="section-flag">
+  <span>For Sale &mdash; Residential</span>
+  <span><a href="/index.html" style="color:#d4c8b0;text-decoration:none">← Back to Marketplace</a></span>
+</div>
+
+<!-- HEADLINE ROW -->
+<div class="headline-row">
+  <div class="headline-main">
+    <div class="kicker">Featured Listing &bull; Society Hill, Philadelphia</div>
+    <h2>A Historic Duplex Where Federal Grandeur Meets City Living</h2>
+    <p class="deck">An exceptionally rare through-unit at 128 Market Street — three bedrooms, original wide-plank floors, and a private walled garden in the heart of one of America's oldest neighborhoods.</p>
+  </div>
+  <div class="price-display">
+    <div class="price-label">Asking Price</div>
+    <div class="price-figure">$685,000</div>
+    <div class="price-sub">$321 per square foot</div>
+    <div class="address-line">128 Market Street, Unit A<br>Society Hill, Philadelphia PA 19106</div>
+  </div>
+</div>
+
+<!-- PHOTO MAIN -->
+<div class="photo-spread">
+  <div class="photo-main">
+    <img id="hero-img" src="" alt="128 Market Street, Philadelphia">
+    <div class="photo-caption">128 Market Street &mdash; The Federal-era brick exterior has been meticulously maintained; the interior was renovated in 2006.</div>
+  </div>
+  <div class="photo-strip" id="photo-strip"></div>
+</div>
+
+<!-- THREE COLUMN BODY -->
+<div class="three-col-body">
+  <div class="col">
+    <div class="col-headline">Federal Origins Preserved in Every Detail</div>
+    <p>Built circa 1798 and converted to residential duplex units in 1962, 128 Market Street is among the finest surviving examples of Federal-style rowhouse architecture in the Society Hill neighborhood. The original wide-plank pine floors — intact on both levels — were discovered beneath layers of mid-century linoleum during the 2006 renovation.</p>
+    <p>Twelve-over-twelve double-hung sash windows flood the parlor and dining rooms with natural light. Original plaster ceiling moldings and chair rail wainscoting have been carefully preserved throughout.</p>
+  </div>
+  <div class="col">
+    <div class="col-headline">A Kitchen for the Modern Era</div>
+    <p>The 2006 renovation brought the kitchen firmly into the present without sacrificing a gram of the building's historic character. Soapstone countertops, custom inset cabinetry painted in a period-appropriate Farrow &amp; Ball deep green, and a Lacanche Cluny range occupy what was once the building's rear service room.</p>
+    <p>A Butler's pantry — complete with its original plate-rack shelving — connects kitchen to dining room, a feature rarely found intact in the neighborhood. The rear addition adds a mudroom and direct access to the walled garden.</p>
+  </div>
+  <div class="col">
+    <div class="col-headline">Society Hill: The Address That Says Everything</div>
+    <p>Society Hill is Philadelphia's most storied residential neighborhood — a forty-block historic district where the cobblestones predate the Republic. Residents walk to Independence Hall, the Head House Farmers' Market, and the finest restaurants on 3rd Street in under eight minutes.</p>
+    <p>The property is listed on the Philadelphia Register of Historic Places. The current owners have invested significantly in exterior restoration, including repointing the original Flemish bond brickwork in 2005 and replacing the copper gutters and downspouts in 2007.</p>
+  </div>
+</div>
+
+<!-- DATA SECTION -->
+<div class="data-section">
+  <div class="data-left">
+    <h3>Property Particulars</h3>
+    <table class="property-table">
+      <tr><td>List Price</td><td>$685,000</td></tr>
+      <tr><td>Price / Sq Ft</td><td>$321</td></tr>
+      <tr><td>Property Type</td><td>Historic Duplex, Unit A</td></tr>
+      <tr><td>Bedrooms</td><td>3</td></tr>
+      <tr><td>Bathrooms</td><td>2 Full, 1 Half</td></tr>
+      <tr><td>Square Footage</td><td>2,134 sq ft</td></tr>
+      <tr><td>Lot</td><td>0.06 acres / includes walled garden</td></tr>
+      <tr><td>Year Built</td><td>c. 1798 / Reno. 2006</td></tr>
+      <tr><td>Historic Status</td><td>Philadelphia Register of Historic Places</td></tr>
+    </table>
+  </div>
+  <div class="data-right">
+    <h3>Financial Details</h3>
+    <table class="property-table">
+      <tr><td>Annual Taxes</td><td>$7,650</td></tr>
+      <tr><td>HOA Fee</td><td>$280 / month</td></tr>
+      <tr><td>HOA Includes</td><td>Exterior maintenance, insurance</td></tr>
+      <tr><td>Zoning</td><td>RM-1 Residential Mixed</td></tr>
+      <tr><td>School District</td><td>School District of Philadelphia</td></tr>
+      <tr><td>Walk Score</td><td>97 / Walker's Paradise</td></tr>
+      <tr><td>Transit Score</td><td>88 / Excellent Transit</td></tr>
+      <tr><td>MLS Number</td><td>PHL-2007-4412</td></tr>
+      <tr><td>DOM</td><td>12 days</td></tr>
+    </table>
+  </div>
+</div>
+
+<!-- AGENT SECTION -->
+<div class="agent-section">
+  <div>
+    <div class="agent-name">Margaret Halliday</div>
+    <div class="agent-detail">Philadelphia Property Register &bull; Society Hill Office &bull; (215) 555-0188</div>
+    <div class="agent-detail">mhalliday@phillypropertyregister.com</div>
+  </div>
+  <div>
+    <a href="mailto:mhalliday@phillypropertyregister.com" class="btn-contact">Request Showing</a>
+    <a href="tel:+12155550188" class="btn-contact btn-secondary">Call Agent</a>
+  </div>
+</div>
+
+<!-- MORE PHOTOS -->
+<div class="more-photos">
+  <h3>Interior Photography</h3>
+  <div class="photo-grid-cols" id="photo-grid"></div>
+</div>
+
+<!-- FOOTER -->
+<div class="foot">
+  <span>&copy; 2007 The Philadelphia Property Register. All rights reserved.</span>
+  <span><a href="/index.html">Marketplace</a></span>
+</div>
+
+<script>
+const IMAGES = __IMAGES_JSON__;
+
+if (IMAGES[0]) document.getElementById('hero-img').src = IMAGES[0];
+
+// Photo strip — 4 images
+const strip = document.getElementById('photo-strip');
+IMAGES.slice(1, 5).forEach((src, i) => {
+  const div = document.createElement('div');
+  div.className = 'photo-strip-item';
+  const img = document.createElement('img');
+  img.src = src;
+  img.alt = 'Photo ' + (i + 2);
+  img.loading = 'lazy';
+  div.appendChild(img);
+  strip.appendChild(div);
+});
+
+// Masonry photo grid
+const grid = document.getElementById('photo-grid');
+IMAGES.slice(5).forEach((src, i) => {
+  const div = document.createElement('div');
+  div.className = 'photo-grid-item';
+  const img = document.createElement('img');
+  img.src = src;
+  img.alt = 'Interior ' + (i + 6);
+  img.loading = 'lazy';
+  // Vary aspect ratios for newspaper feel
+  img.style.height = (i % 3 === 0 ? '240' : i % 3 === 1 ? '160' : '200') + 'px';
+  img.style.objectFit = 'cover';
+  div.appendChild(img);
+  grid.appendChild(div);
+});
+</script>
+</body>
+</html>

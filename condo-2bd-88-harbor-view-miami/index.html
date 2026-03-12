@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>88 Harbor View Drive #3201, Miami FL | Glassmorphism | Brickell Luxury</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ── 2019 Glassmorphism — frosted glass, blur, gradients ── */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+:root{
+  --grad1:#0f2027; --grad2:#203a43; --grad3:#2c5364;
+  --glass:rgba(255,255,255,.08); --glass2:rgba(255,255,255,.13);
+  --border-glass:rgba(255,255,255,.15);
+  --text:#fff; --muted:rgba(255,255,255,.6);
+  --accent:#00d4ff; --accent2:#7b2ff7; --r:20px;
+}
+html{scroll-behavior:smooth;}
+body{
+  background:linear-gradient(135deg, var(--grad1), var(--grad2), var(--grad3));
+  min-height:100vh; color:var(--text);
+  font-family:'Space Grotesk',system-ui,sans-serif;
+}
+
+/* Animated bg orbs */
+body::before,body::after{
+  content:''; position:fixed; border-radius:50%; pointer-events:none; z-index:0;
+}
+body::before{width:600px;height:600px;background:radial-gradient(circle,rgba(0,212,255,.18),transparent 70%);top:-200px;right:-100px;animation:float1 8s ease-in-out infinite;}
+body::after{width:500px;height:500px;background:radial-gradient(circle,rgba(123,47,247,.18),transparent 70%);bottom:-150px;left:-100px;animation:float2 10s ease-in-out infinite;}
+@keyframes float1{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(40px) scale(1.05)}}
+@keyframes float2{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-40px) scale(1.05)}}
+
+/* All content above orbs */
+nav,main,footer{position:relative;z-index:1;}
+
+/* Glass mixin */
+.glass{
+  background:var(--glass);
+  backdrop-filter:blur(20px);
+  -webkit-backdrop-filter:blur(20px);
+  border:1px solid var(--border-glass);
+  border-radius:var(--r);
+}
+
+/* NAV */
+nav{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:0 48px; height:64px;
+  background:rgba(15,32,39,.6);
+  backdrop-filter:blur(24px);
+  border-bottom:1px solid var(--border-glass);
+  position:sticky;top:0;z-index:100;
+}
+.nav-logo{font-size:16px;font-weight:700;letter-spacing:-.3px;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+.nav-links a{color:var(--muted);text-decoration:none;font-size:13px;font-weight:500;margin-left:24px;transition:color .2s;}
+.nav-links a:hover{color:var(--text);}
+.nav-cta{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;border:none;border-radius:10px;padding:9px 22px;font-size:13px;font-weight:600;cursor:pointer;font-family:inherit;}
+
+/* FULLSCREEN HERO */
+.hero{height:90vh;position:relative;overflow:hidden;display:flex;align-items:flex-end;}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+.hero-grad{position:absolute;inset:0;background:linear-gradient(to top,rgba(15,32,39,.95) 0%,rgba(15,32,39,.3) 60%,transparent 100%);}
+.hero-glass-card{
+  position:relative;z-index:2;
+  margin:0 48px 48px;
+  padding:32px 36px;
+  background:rgba(255,255,255,.07);
+  backdrop-filter:blur(28px);
+  border:1px solid rgba(255,255,255,.18);
+  border-radius:24px;
+  display:flex;align-items:flex-end;justify-content:space-between;width:calc(100% - 96px);
+  box-shadow:0 8px 40px rgba(0,0,0,.4);
+}
+.hgc-left{}
+.hgc-badge{display:inline-flex;align-items:center;gap:7px;background:rgba(0,212,255,.15);border:1px solid rgba(0,212,255,.3);color:var(--accent);font-size:11px;font-weight:700;padding:4px 12px;border-radius:100px;margin-bottom:14px;text-transform:uppercase;letter-spacing:.8px;}
+.hgc-dot{width:7px;height:7px;background:var(--accent);border-radius:50%;animation:pulse 1.5s infinite;}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+.hgc-addr{font-size:28px;font-weight:700;letter-spacing:-.5px;}
+.hgc-city{color:var(--muted);font-size:14px;margin-top:4px;}
+.hgc-right{text-align:right;}
+.hgc-price{font-size:36px;font-weight:700;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+.hgc-psf{color:var(--muted);font-size:13px;margin-top:4px;}
+
+/* MAIN */
+main{max-width:1240px;margin:0 auto;padding:40px 48px 60px;}
+.back-link{display:inline-flex;align-items:center;gap:6px;color:var(--muted);text-decoration:none;font-size:13px;font-weight:500;margin-bottom:32px;transition:color .2s;}
+.back-link:hover{color:var(--text);}
+
+/* Stats */
+.stats-glass{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-bottom:32px;}
+.sg-item{padding:20px;text-align:center;}
+.sg-val{font-size:24px;font-weight:700;background:linear-gradient(135deg,#fff,rgba(255,255,255,.75));-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+.sg-lbl{font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.8px;color:var(--muted);margin-top:5px;}
+
+/* Two-col layout */
+.layout{display:grid;grid-template-columns:1fr 360px;gap:24px;align-items:start;}
+
+/* Content cards */
+.gc{margin-bottom:20px;padding:28px 32px;}
+.gc-title{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:1.2px;color:var(--accent);margin-bottom:16px;}
+.gc-text{font-size:15px;line-height:1.85;color:rgba(255,255,255,.8);}
+
+/* Masonry gallery */
+.glass-gallery{columns:3;gap:10px;}
+.gg-item{break-inside:avoid;margin-bottom:10px;border-radius:14px;overflow:hidden;border:1px solid rgba(255,255,255,.1);}
+.gg-item img{width:100%;display:block;transition:transform .4s;}
+.gg-item:hover img{transform:scale(1.06);}
+
+/* Features */
+.feat-glass{display:flex;flex-wrap:wrap;gap:8px;}
+.fg{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:100px;padding:7px 16px;font-size:12px;font-weight:600;color:rgba(255,255,255,.85);}
+.fg:hover{background:rgba(0,212,255,.15);border-color:rgba(0,212,255,.3);color:var(--accent);}
+
+/* Sidebar */
+.price-glass{padding:28px;margin-bottom:16px;background:linear-gradient(135deg,rgba(0,212,255,.1),rgba(123,47,247,.1));border:1px solid rgba(0,212,255,.2);}
+.pg-label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--muted);}
+.pg-price{font-size:38px;font-weight:700;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin:6px 0 3px;}
+.pg-psf{font-size:12px;color:var(--muted);}
+.pg-badge{display:inline-flex;align-items:center;gap:6px;background:rgba(0,212,255,.12);color:var(--accent);border:1px solid rgba(0,212,255,.25);font-size:11px;font-weight:700;padding:4px 12px;border-radius:100px;margin-top:12px;}
+
+.detail-glass{padding:20px 24px;margin-bottom:16px;}
+.dg-row{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.07);font-size:13px;}
+.dg-row:last-child{border-bottom:none;}
+.dg-k{color:var(--muted);}
+.dg-v{font-weight:600;}
+
+.agent-glass{padding:24px;margin-bottom:16px;background:rgba(123,47,247,.12);border:1px solid rgba(123,47,247,.25);}
+.ag-name{font-size:17px;font-weight:700;margin-bottom:2px;}
+.ag-title{font-size:12px;color:var(--muted);margin-bottom:16px;}
+.gb{display:block;width:100%;padding:13px;border-radius:12px;font-size:13px;font-weight:700;text-align:center;cursor:pointer;font-family:inherit;text-decoration:none;margin-bottom:10px;transition:opacity .2s;}
+.gb:hover{opacity:.85;text-decoration:none;}
+.gb-grad{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;border:none;}
+.gb-out{background:transparent;color:var(--text);border:1px solid var(--border-glass);}
+
+footer{border-top:1px solid var(--border-glass);padding:32px 48px;display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--muted);}
+.fl{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;font-weight:700;}
+footer a{color:var(--accent);text-decoration:none;}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">Brickell Luxury</div>
+  <div class="nav-links">
+    <a href="/index.html">Marketplace</a>
+    <a href="#">Buy</a>
+    <a href="#">Rentals</a>
+    <a href="#">Agents</a>
+  </div>
+  <button class="nav-cta">Book Showing</button>
+</nav>
+
+<div class="hero">
+  <img id="hero-img" class="hero-img" src="" alt="88 Harbor View hero">
+  <div class="hero-grad"></div>
+  <div class="hero-glass-card">
+    <div class="hgc-left">
+      <div class="hgc-badge"><span class="hgc-dot"></span>Active Listing</div>
+      <div class="hgc-addr">88 Harbor View Drive, #3201</div>
+      <div class="hgc-city">Brickell, Miami FL 33131 · Luxury Condo</div>
+    </div>
+    <div class="hgc-right">
+      <div class="hgc-price">$1,750,000</div>
+      <div class="hgc-psf">$1,080 / sq ft</div>
+    </div>
+  </div>
+</div>
+
+<main>
+  <a href="/index.html" class="back-link">← Back to Marketplace</a>
+
+  <div class="stats-glass">
+    <div class="glass sg-item"><div class="sg-val">2</div><div class="sg-lbl">Beds</div></div>
+    <div class="glass sg-item"><div class="sg-val">2</div><div class="sg-lbl">Baths</div></div>
+    <div class="glass sg-item"><div class="sg-val">1,620</div><div class="sg-lbl">Sq Ft</div></div>
+    <div class="glass sg-item"><div class="sg-val">32</div><div class="sg-lbl">Floor</div></div>
+    <div class="glass sg-item"><div class="sg-val">2019</div><div class="sg-lbl">Year</div></div>
+    <div class="glass sg-item"><div class="sg-val">1</div><div class="sg-lbl">Parking</div></div>
+  </div>
+
+  <div class="layout">
+    <div>
+      <div class="glass gc">
+        <div class="gc-title">About This Residence</div>
+        <p class="gc-text">Perched on the 32nd floor of Brickell's most sought-after tower, Unit 3201 is a study in panoramic luxury. Floor-to-ceiling curved glass walls frame uninterrupted Biscayne Bay, Downtown Miami, and open Atlantic views — a 270-degree horizon spectacle that changes with every hour of the day. The interior was designed by Minotti in partnership with the developer, featuring Italian engineered oak floors, a floating Corian kitchen with Wolf appliances, and custom motorized shading throughout. Both bedrooms have en-suite spa baths with freestanding soaking tubs and walk-in rainfall showers. Building amenities include a 50,000 sqft Sky Club, rooftop pool, Equinox, and 24-hour valet.</p>
+      </div>
+
+      <div class="glass gc">
+        <div class="gc-title">Features</div>
+        <div class="feat-glass">
+          <span class="fg">270° Bay views</span>
+          <span class="fg">Minotti interior design</span>
+          <span class="fg">Floor-to-ceiling curved glass</span>
+          <span class="fg">Wolf appliances</span>
+          <span class="fg">Italian oak floors</span>
+          <span class="fg">50k sqft Sky Club</span>
+          <span class="fg">Rooftop Equinox gym</span>
+          <span class="fg">24hr valet parking</span>
+          <span class="fg">Freestanding soaking tubs</span>
+          <span class="fg">Private elevator foyer</span>
+        </div>
+      </div>
+
+      <div class="glass gc">
+        <div class="gc-title">Gallery</div>
+        <div class="glass-gallery" id="gallery"></div>
+      </div>
+    </div>
+
+    <div>
+      <div class="glass price-glass">
+        <div class="pg-label">List Price</div>
+        <div class="pg-price">$1,750,000</div>
+        <div class="pg-psf">$1,080 per sq ft</div>
+        <div class="pg-badge">✓ For Sale</div>
+      </div>
+
+      <div class="glass detail-glass">
+        <div class="dg-row"><span class="dg-k">Type</span><span class="dg-v">Luxury Condo</span></div>
+        <div class="dg-row"><span class="dg-k">Year Built</span><span class="dg-v">2019</span></div>
+        <div class="dg-row"><span class="dg-k">Floor</span><span class="dg-v">32 of 56</span></div>
+        <div class="dg-row"><span class="dg-k">Living Area</span><span class="dg-v">1,620 sqft</span></div>
+        <div class="dg-row"><span class="dg-k">Parking</span><span class="dg-v">1 Deeded</span></div>
+        <div class="dg-row"><span class="dg-k">HOA</span><span class="dg-v">$2,800/mo</span></div>
+        <div class="dg-row"><span class="dg-k">Taxes</span><span class="dg-v">$24,600/yr</span></div>
+        <div class="dg-row"><span class="dg-k">MLS #</span><span class="dg-v">MIA-2019-8832</span></div>
+      </div>
+
+      <div class="agent-glass glass">
+        <div class="ag-name">Daniela Voss</div>
+        <div class="ag-title">Brickell Luxury Realty · (305) 555-0512</div>
+        <a href="mailto:dvoss@brickell.com" class="gb gb-grad">✉ Send Enquiry</a>
+        <a href="tel:+13055550512" class="gb gb-out">📞 (305) 555-0512</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="fl">Brickell Luxury</div>
+  <p>&copy; 2019 Brickell Luxury Realty. <a href="/index.html">Marketplace</a></p>
+</footer>
+
+<script>
+const IMAGES = __IMAGES_JSON__;
+if(IMAGES[0]) document.getElementById('hero-img').src = IMAGES[0];
+const gallery = document.getElementById('gallery');
+IMAGES.slice(1).forEach((src,i)=>{
+  const d=document.createElement('div'); d.className='gg-item';
+  const img=document.createElement('img');
+  img.src=src; img.alt='Photo '+(i+2); img.loading='lazy';
+  d.appendChild(img); gallery.appendChild(d);
+});
+</script>
+</body>
+</html>

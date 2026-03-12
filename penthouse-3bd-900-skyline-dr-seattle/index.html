@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>900 Skyline Drive PH1, Seattle WA | Neumorphism | Pacific Summit Realty</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* ── 2020 Neumorphism — soft extruded shadows, pale ── */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+:root{
+  --bg:#e0e5ec; --s:#e0e5ec;
+  --sh-dark:rgba(163,177,198,.6); --sh-light:rgba(255,255,255,.8);
+  --text:#333d4d; --muted:#8a9ab0; --accent:#4f8ef7; --accent2:#7b5ea7;
+  --neu: 8px 8px 20px var(--sh-dark), -8px -8px 20px var(--sh-light);
+  --neu-in: inset 5px 5px 12px var(--sh-dark), inset -5px -5px 12px var(--sh-light);
+  --neu-sm: 4px 4px 10px var(--sh-dark), -4px -4px 10px var(--sh-light);
+}
+html{scroll-behavior:smooth;}
+body{background:var(--bg);color:var(--text);font-family:'Poppins',system-ui,sans-serif;min-height:100vh;}
+
+/* MIXIN CLASSES */
+.neu{box-shadow:var(--neu);border-radius:20px;}
+.neu-in{box-shadow:var(--neu-in);border-radius:16px;}
+.neu-sm{box-shadow:var(--neu-sm);border-radius:14px;}
+
+/* NAV */
+nav{display:flex;align-items:center;justify-content:space-between;padding:0 48px;height:68px;background:var(--bg);box-shadow:0 4px 20px rgba(163,177,198,.4);}
+.nav-logo{font-size:17px;font-weight:700;color:var(--text);}
+.nav-logo span{color:var(--accent);}
+.nav-links a{color:var(--muted);font-size:13px;font-weight:500;text-decoration:none;margin-left:24px;transition:color .2s;}
+.nav-links a:hover{color:var(--text);}
+.nav-cta{box-shadow:var(--neu);background:var(--bg);color:var(--accent);font-size:13px;font-weight:700;padding:10px 24px;border-radius:14px;border:none;cursor:pointer;font-family:inherit;transition:all .2s;}
+.nav-cta:active{box-shadow:var(--neu-in);}
+
+/* HERO */
+.hero{margin:28px 40px;border-radius:28px;overflow:hidden;height:480px;position:relative;box-shadow:12px 12px 32px var(--sh-dark),-12px -12px 32px var(--sh-light);}
+.hero img{width:100%;height:100%;object-fit:cover;display:block;}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.7),rgba(0,0,0,.1));}
+.hero-info{position:absolute;bottom:0;left:0;right:0;padding:32px 40px;display:flex;align-items:flex-end;justify-content:space-between;}
+.hi-left{}
+.hi-badge{display:inline-flex;align-items:center;gap:7px;background:rgba(79,142,247,.25);border:1px solid rgba(79,142,247,.4);color:#7dc4ff;font-size:11px;font-weight:700;padding:4px 12px;border-radius:100px;margin-bottom:12px;letter-spacing:.6px;}
+.hi-pulse{width:7px;height:7px;background:#7dc4ff;border-radius:50%;animation:p 1.5s infinite;}
+@keyframes p{0%,100%{opacity:1}50%{opacity:.3}}
+.hi-title{font-size:26px;font-weight:800;color:#fff;letter-spacing:-.5px;}
+.hi-sub{color:rgba(255,255,255,.7);font-size:14px;margin-top:4px;}
+.hi-price{font-size:34px;font-weight:800;color:#fff;}
+.hi-psf{color:rgba(255,255,255,.6);font-size:13px;}
+
+/* BACK + WRAP */
+.back-link{display:inline-flex;align-items:center;gap:6px;color:var(--muted);text-decoration:none;font-size:13px;padding:12px 48px;transition:color .2s;}
+.back-link:hover{color:var(--text);}
+
+.main-wrap{max-width:1240px;margin:0 auto;padding:0 40px 60px;}
+
+/* STATS ROW */
+.stat-row{display:flex;gap:16px;margin:20px 0 28px;}
+.stat-neu{flex:1;padding:20px;text-align:center;}
+.sn-n{font-size:26px;font-weight:800;color:var(--text);}
+.sn-l{font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.8px;color:var(--muted);margin-top:4px;}
+
+/* CONTENT GRID */
+.content-grid{display:grid;grid-template-columns:1fr 340px;gap:20px;align-items:start;}
+
+/* Content cards */
+.nc{padding:28px 32px;margin-bottom:20px;}
+.nc-title{font-size:14px;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.8px;margin-bottom:16px;}
+.nc-text{font-size:14px;line-height:1.9;color:#4a5568;}
+
+/* Gallery neu */
+.neu-gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:20px;}
+.ng-item{border-radius:16px;overflow:hidden;box-shadow:var(--neu-sm);}
+.ng-item img{width:100%;height:140px;object-fit:cover;display:block;transition:transform .4s;}
+.ng-item:hover img{transform:scale(1.05);}
+
+/* Features */
+.feat-neu{display:flex;flex-wrap:wrap;gap:10px;}
+.fn{padding:9px 18px;border-radius:100px;font-size:12px;font-weight:600;color:var(--text);box-shadow:4px 4px 10px var(--sh-dark),-4px -4px 10px var(--sh-light);background:var(--bg);}
+.fn:hover{box-shadow:var(--neu-in);cursor:default;}
+
+/* SIDEBAR */
+.price-neu{padding:28px;margin-bottom:20px;background:linear-gradient(135deg,var(--accent),var(--accent2));border-radius:20px;box-shadow:8px 8px 24px rgba(79,142,247,.3);}
+.pn-label{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:1px;color:rgba(255,255,255,.75);}
+.pn-price{font-size:38px;font-weight:800;color:#fff;margin:6px 0 3px;}
+.pn-psf{font-size:13px;color:rgba(255,255,255,.7);}
+.pn-badge{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.2);color:#fff;font-size:11px;font-weight:700;padding:5px 14px;border-radius:100px;margin-top:12px;}
+
+.detail-neu{padding:20px 24px;margin-bottom:20px;}
+.dr-neu{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid rgba(163,177,198,.3);font-size:13px;}
+.dr-neu:last-child{border-bottom:none;}
+.dr-k{color:var(--muted);}
+.dr-v{font-weight:600;}
+
+.agent-neu{padding:24px;margin-bottom:20px;}
+.an-name{font-size:17px;font-weight:700;margin-bottom:3px;}
+.an-title{font-size:12px;color:var(--muted);margin-bottom:16px;}
+.an-phone{font-size:15px;font-weight:700;color:var(--accent);margin-bottom:16px;}
+.neu-btn{display:block;width:100%;padding:13px;border-radius:14px;font-size:13px;font-weight:700;text-align:center;text-decoration:none;cursor:pointer;border:none;font-family:inherit;box-shadow:var(--neu);background:var(--bg);color:var(--text);transition:all .2s;margin-bottom:10px;}
+.neu-btn:hover{box-shadow:var(--neu-in);text-decoration:none;}
+.neu-btn.accent{background:var(--accent);color:#fff;box-shadow:6px 6px 16px rgba(79,142,247,.35),-4px -4px 12px var(--sh-light);}
+
+footer{text-align:center;padding:28px;font-size:12px;color:var(--muted);}
+footer a{color:var(--accent);text-decoration:none;}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">Pacific <span>Summit</span></div>
+  <div class="nav-links">
+    <a href="/index.html">Marketplace</a>
+    <a href="#">Buy</a>
+    <a href="#">Rent</a>
+    <a href="#">Sell</a>
+  </div>
+  <button class="nav-cta">Schedule Tour</button>
+</nav>
+
+<div class="hero">
+  <img id="hero-img" src="" alt="900 Skyline Drive hero">
+  <div class="hero-overlay"></div>
+  <div class="hero-info">
+    <div class="hi-left">
+      <div class="hi-badge"><span class="hi-pulse"></span>Active</div>
+      <div class="hi-title">900 Skyline Drive, PH1</div>
+      <div class="hi-sub">First Hill, Seattle WA 98101 · Penthouse</div>
+    </div>
+    <div>
+      <div class="hi-price">$3,400,000</div>
+      <div class="hi-psf">$1,417 / sq ft</div>
+    </div>
+  </div>
+</div>
+
+<a href="/index.html" class="back-link">← Back to Marketplace</a>
+
+<div class="main-wrap">
+  <div class="stat-row">
+    <div class="stat-neu neu"><div class="sn-n">3</div><div class="sn-l">Beds</div></div>
+    <div class="stat-neu neu"><div class="sn-n">3.5</div><div class="sn-l">Baths</div></div>
+    <div class="stat-neu neu"><div class="sn-n">2,400</div><div class="sn-l">Sq Ft</div></div>
+    <div class="stat-neu neu"><div class="sn-n">2020</div><div class="sn-l">Year</div></div>
+    <div class="stat-neu neu"><div class="sn-n">2</div><div class="sn-l">Parking</div></div>
+    <div class="stat-neu neu"><div class="sn-n">42</div><div class="sn-l">Floor</div></div>
+  </div>
+
+  <div class="content-grid">
+    <div>
+      <div class="nc neu">
+        <div class="nc-title">About</div>
+        <p class="nc-text">The crown jewel of Seattle's First Hill skyline, Penthouse 1 at 900 Skyline Drive occupies the entire 42nd floor with 360-degree views spanning Puget Sound, Elliott Bay, the Olympic Mountains, and Mount Rainier. Completed in 2020 by award-winning architect Thomas Rowe, the 2,400 sqft residence features 11-foot ceilings with motorized skylights, a 1,200 sqft wraparound terrace with an outdoor kitchen and fire table, and interiors by Olson Kundig. The kitchen is a study in restraint: seamless Pietra Serena stone, integrated Miele appliances, and a 14-foot island of bookmatched Calacatta marble. A building with hotel-grade services including a private chef program, spa, and 24-hour concierge.</p>
+      </div>
+
+      <div class="neu-gallery" id="gallery"></div>
+
+      <div class="nc neu">
+        <div class="nc-title">Features &amp; Amenities</div>
+        <div class="feat-neu">
+          <span class="fn">360° Sound views</span>
+          <span class="fn">Olson Kundig interiors</span>
+          <span class="fn">1,200 sqft terrace</span>
+          <span class="fn">Motorized skylights</span>
+          <span class="fn">Miele appliances</span>
+          <span class="fn">Hotel chef program</span>
+          <span class="fn">Private spa</span>
+          <span class="fn">2 deeded parking</span>
+          <span class="fn">Outdoor kitchen</span>
+          <span class="fn">11-ft ceilings</span>
+          <span class="fn">24hr concierge</span>
+          <span class="fn">Calacatta island</span>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="price-neu">
+        <div class="pn-label">Listing Price</div>
+        <div class="pn-price">$3,400,000</div>
+        <div class="pn-psf">$1,417 per sq ft</div>
+        <div class="pn-badge">🟢 For Sale</div>
+      </div>
+
+      <div class="detail-neu neu">
+        <div class="dr-neu"><span class="dr-k">Type</span><span class="dr-v">Penthouse</span></div>
+        <div class="dr-neu"><span class="dr-k">Floor</span><span class="dr-v">42 (Top)</span></div>
+        <div class="dr-neu"><span class="dr-k">Year Built</span><span class="dr-v">2020</span></div>
+        <div class="dr-neu"><span class="dr-k">Living Area</span><span class="dr-v">2,400 sqft</span></div>
+        <div class="dr-neu"><span class="dr-k">Terrace</span><span class="dr-v">1,200 sqft</span></div>
+        <div class="dr-neu"><span class="dr-k">Parking</span><span class="dr-v">2 Deeded</span></div>
+        <div class="dr-neu"><span class="dr-k">HOA</span><span class="dr-v">$4,200/mo</span></div>
+        <div class="dr-neu"><span class="dr-k">Taxes</span><span class="dr-v">$42,000/yr</span></div>
+        <div class="dr-neu"><span class="dr-k">MLS #</span><span class="dr-v">SEA-2020-9001</span></div>
+      </div>
+
+      <div class="agent-neu neu">
+        <div class="an-name">Marcus Tran</div>
+        <div class="an-title">Pacific Summit Realty · WA-058471</div>
+        <div class="an-phone">(206) 555-0632</div>
+        <a href="mailto:mtran@pacificsummit.com" class="neu-btn accent">✉ Contact Agent</a>
+        <a href="tel:+12065550632" class="neu-btn">📞 Call Now</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>&copy; 2020 Pacific Summit Realty. <a href="/index.html">Marketplace</a></footer>
+
+<script>
+const IMAGES = __IMAGES_JSON__;
+if(IMAGES[0]) document.getElementById('hero-img').src = IMAGES[0];
+const gallery = document.getElementById('gallery');
+IMAGES.slice(1).forEach((src,i)=>{
+  const d=document.createElement('div'); d.className='ng-item';
+  const img=document.createElement('img');
+  img.src=src; img.alt='Photo '+(i+2); img.loading='lazy';
+  d.appendChild(img); gallery.appendChild(d);
+});
+</script>
+</body>
+</html>

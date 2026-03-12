@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>1230 Canyon Road, Los Angeles CA | Mid-Century Modern | Laurel Realty</title>
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;600;700&family=Cormorant+Garamond:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+<style>
+/* ── 2018 Luxury Dark — black/gold, full-bleed, serif ── */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+:root{--bg:#0c0c0c;--s:#161616;--gold:#c9a84c;--gold2:#e8c97e;--white:#f5f5f0;--muted:#888;--border:rgba(201,168,76,.2);}
+html{scroll-behavior:smooth;}
+body{background:var(--bg);color:var(--white);font-family:'Josefin Sans',sans-serif;letter-spacing:.02em;}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:0 60px;height:66px;background:rgba(12,12,12,.85);backdrop-filter:blur(16px);border-bottom:1px solid var(--border);}
+.nav-l{font-size:13px;font-weight:300;letter-spacing:4px;text-transform:uppercase;color:var(--gold);}
+.nav-r{display:flex;gap:32px;align-items:center;}
+.nav-r a{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);text-decoration:none;transition:color .2s;}
+.nav-r a:hover{color:var(--white);}
+.nav-cta{border:1px solid var(--gold);color:var(--gold);font-size:11px;letter-spacing:2px;text-transform:uppercase;padding:8px 22px;background:transparent;cursor:pointer;font-family:inherit;transition:all .2s;}
+.nav-cta:hover{background:var(--gold);color:#000;}
+
+/* HERO — full bleed */
+.hero{height:100vh;position:relative;overflow:hidden;display:flex;align-items:flex-end;}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.85) 0%,rgba(0,0,0,.2) 50%,transparent 100%);}
+.hero-content{position:relative;z-index:2;padding:0 60px 64px;width:100%;}
+.hero-tag{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--gold);margin-bottom:20px;display:flex;align-items:center;gap:14px;}
+.hero-tag::before{content:'';width:40px;height:1px;background:var(--gold);}
+.hero-title{font-family:'Cormorant Garamond',serif;font-size:clamp(44px,6vw,88px);font-weight:400;font-style:italic;line-height:1.0;letter-spacing:-1px;margin-bottom:14px;}
+.hero-sub{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--muted);margin-bottom:28px;}
+.hero-price{font-size:36px;font-weight:600;color:var(--gold);letter-spacing:1px;}
+
+/* STATS BAND */
+.stats-band{display:flex;border-top:1px solid var(--border);border-bottom:1px solid var(--border);}
+.sb-item{flex:1;padding:28px 36px;border-right:1px solid var(--border);text-align:center;}
+.sb-item:last-child{border-right:none;}
+.sb-n{font-size:30px;font-weight:600;color:var(--gold);margin-bottom:4px;}
+.sb-l{font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:var(--muted);}
+
+/* CONTENT */
+.content-wrap{max-width:1200px;margin:0 auto;padding:80px 60px;}
+.section-eyebrow{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--gold);margin-bottom:18px;display:flex;align-items:center;gap:14px;}
+.section-eyebrow::before{content:'';width:30px;height:1px;background:var(--gold);}
+.section-heading{font-family:'Cormorant Garamond',serif;font-size:36px;font-style:italic;font-weight:400;margin-bottom:24px;letter-spacing:-.5px;}
+.body-text{font-size:15px;line-height:1.9;color:#c8c8b8;font-weight:300;max-width:640px;}
+
+/* Image grid */
+.img-grid{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:300px 240px;gap:4px;margin:60px 0;}
+.ig-1{grid-row:1/3;overflow:hidden;}
+.ig-2,.ig-3{overflow:hidden;}
+.img-grid div img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s;}
+.img-grid div:hover img{transform:scale(1.04);}
+
+/* Two-col */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:80px;margin:60px 0;}
+
+/* Features */
+.feature-line{display:flex;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid var(--border);font-size:13px;font-weight:300;letter-spacing:.5px;}
+.feature-line::before{content:'—';color:var(--gold);flex-shrink:0;}
+
+/* Details list */
+.detail-entry{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--border);font-size:12px;}
+.de-key{color:var(--muted);letter-spacing:1px;text-transform:uppercase;font-size:10px;}
+.de-val{font-weight:600;letter-spacing:.5px;}
+
+/* Agent */
+.agent-block{border:1px solid var(--border);padding:36px;margin-top:60px;}
+.agent-name{font-family:'Cormorant Garamond',serif;font-size:28px;font-style:italic;color:var(--gold);margin-bottom:4px;}
+.agent-title{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-bottom:20px;}
+.agent-actions{display:flex;gap:14px;margin-top:20px;}
+.aa-btn{flex:1;padding:13px;text-align:center;font-size:11px;letter-spacing:2px;text-transform:uppercase;cursor:pointer;text-decoration:none;font-family:inherit;transition:all .2s;}
+.aa-btn.gold-fill{background:var(--gold);color:#000;border:1px solid var(--gold);}
+.aa-btn.gold-fill:hover{background:var(--gold2);}
+.aa-btn.outline{border:1px solid var(--border);color:var(--white);background:transparent;}
+.aa-btn.outline:hover{border-color:var(--gold);color:var(--gold);}
+
+/* Gallery */
+.gallery-full{columns:4;gap:4px;margin-top:60px;}
+.gallery-full div{break-inside:avoid;margin-bottom:4px;overflow:hidden;}
+.gallery-full div img{width:100%;display:block;transition:transform .4s;}
+.gallery-full div:hover img{transform:scale(1.05);}
+
+.back-link{position:absolute;top:80px;left:60px;z-index:10;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);text-decoration:none;}
+.back-link:hover{color:var(--white);}
+
+footer{border-top:1px solid var(--border);padding:36px 60px;display:flex;justify-content:space-between;align-items:center;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);}
+footer a{color:var(--gold);text-decoration:none;}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-l">Laurel Realty</div>
+  <div class="nav-r">
+    <a href="/index.html">Marketplace</a>
+    <a href="#">Properties</a>
+    <a href="#">Journal</a>
+    <button class="nav-cta">Enquire</button>
+  </div>
+</nav>
+
+<div class="hero">
+  <img id="hero-img" src="" alt="1230 Canyon Road hero">
+  <div class="hero-overlay"></div>
+  <a href="/index.html" class="back-link">← All Listings</a>
+  <div class="hero-content">
+    <div class="hero-tag">Featured Property · Los Angeles</div>
+    <h1 class="hero-title">1230 Canyon Road</h1>
+    <div class="hero-sub">Laurel Canyon, Los Angeles CA 90046</div>
+    <div class="hero-price">$3,200,000</div>
+  </div>
+</div>
+
+<div class="stats-band">
+  <div class="sb-item"><div class="sb-n">4</div><div class="sb-l">Bedrooms</div></div>
+  <div class="sb-item"><div class="sb-n">3.5</div><div class="sb-l">Bathrooms</div></div>
+  <div class="sb-item"><div class="sb-n">3,100</div><div class="sb-l">Square Feet</div></div>
+  <div class="sb-item"><div class="sb-n">1962</div><div class="sb-l">Year Built</div></div>
+  <div class="sb-item"><div class="sb-n">0.6 ac</div><div class="sb-l">Lot Size</div></div>
+</div>
+
+<div class="content-wrap">
+  <div class="section-eyebrow">About the Property</div>
+  <h2 class="section-heading">A Laurel Canyon Original</h2>
+  <p class="body-text">A landmark 1962 mid-century modern by noted California architect Robert Marsh, this four-bedroom estate occupies a private canyon ridge above the creative heart of Los Angeles. The original post-and-beam structure has been masterfully expanded and restored, retaining every hallmark of the period — terrazzo floors, clerestory windows, exposed structural redwood, and a floating staircase — while integrating a state-of-the-art kitchen, Lutron automation, and seamless indoor-outdoor living. The canyon-view pool terrace and guest house complete a compound of rare authenticity and caliber.</p>
+
+  <!-- Image grid -->
+  <div class="img-grid">
+    <div class="ig-1"><img id="img2" src="" alt="Living"></div>
+    <div class="ig-2"><img id="img3" src="" alt="Kitchen"></div>
+    <div class="ig-3"><img id="img4" src="" alt="Pool"></div>
+  </div>
+
+  <div class="two-col">
+    <div>
+      <div class="section-eyebrow">Features</div>
+      <div id="features-list">
+        <div class="feature-line">Original post-and-beam architecture</div>
+        <div class="feature-line">Terrazzo floors throughout</div>
+        <div class="feature-line">Clerestory windows, canyon views</div>
+        <div class="feature-line">Lutron smart home system</div>
+        <div class="feature-line">Canyon-view infinity pool</div>
+        <div class="feature-line">Detached guest house / studio</div>
+        <div class="feature-line">Restored floating staircase</div>
+        <div class="feature-line">Wolf + Sub-Zero kitchen</div>
+      </div>
+    </div>
+    <div>
+      <div class="section-eyebrow">Details</div>
+      <div class="detail-entry"><span class="de-key">Type</span><span class="de-val">Mid-Century Modern</span></div>
+      <div class="detail-entry"><span class="de-key">Beds</span><span class="de-val">4 + Guest House</span></div>
+      <div class="detail-entry"><span class="de-key">Baths</span><span class="de-val">3 Full / 1 Half</span></div>
+      <div class="detail-entry"><span class="de-key">Living Area</span><span class="de-val">3,100 sqft</span></div>
+      <div class="detail-entry"><span class="de-key">Lot</span><span class="de-val">0.6 acres</span></div>
+      <div class="detail-entry"><span class="de-key">Garage</span><span class="de-val">2-Car Carport</span></div>
+      <div class="detail-entry"><span class="de-key">Annual Taxes</span><span class="de-val">$38,200</span></div>
+      <div class="detail-entry"><span class="de-key">MLS #</span><span class="de-val">LA-2018-1230</span></div>
+    </div>
+  </div>
+
+  <!-- Agent -->
+  <div class="agent-block">
+    <div class="agent-name">Vivienne Cole</div>
+    <div class="agent-title">Principal · Laurel Realty · Lic# CA-019283</div>
+    <div style="font-size:13px;color:#aaa;font-weight:300;">(323) 555-0461 &nbsp;·&nbsp; vcole@laurelrealty.com</div>
+    <div class="agent-actions">
+      <a href="mailto:vcole@laurelrealty.com" class="aa-btn gold-fill">Request Private Viewing</a>
+      <a href="tel:+13235550461" class="aa-btn outline">Call Agent</a>
+    </div>
+  </div>
+
+  <!-- Gallery -->
+  <div class="section-eyebrow" style="margin-top:60px;">Gallery</div>
+  <div class="gallery-full" id="gallery"></div>
+</div>
+
+<footer>
+  <span>Laurel Realty &copy; 2018</span>
+  <a href="/index.html">Marketplace</a>
+</footer>
+
+<script>
+const IMAGES = __IMAGES_JSON__;
+if(IMAGES[0]) document.getElementById('hero-img').src = IMAGES[0];
+if(IMAGES[1]) document.getElementById('img2').src = IMAGES[1];
+if(IMAGES[2]) document.getElementById('img3').src = IMAGES[2];
+if(IMAGES[3]) document.getElementById('img4').src = IMAGES[3];
+const gallery = document.getElementById('gallery');
+IMAGES.slice(4).forEach((src,i)=>{
+  const d=document.createElement('div');
+  const img=document.createElement('img');
+  img.src=src; img.alt='Photo '+(i+5); img.loading='lazy';
+  d.appendChild(img); gallery.appendChild(d);
+});
+</script>
+</body>
+</html>
